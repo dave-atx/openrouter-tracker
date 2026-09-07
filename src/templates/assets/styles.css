@@ -530,6 +530,48 @@ footer a.plain:hover { text-decoration: underline; }
 
 /* ---------------------------------- misc ---------------------------------- */
 
+.new-this-week {
+  max-width: var(--max);
+  margin: 1.5rem auto 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, var(--surface), color-mix(in srgb, var(--surface) 92%, transparent));
+}
+
+.new-this-week-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: .75rem;
+}
+
+.new-this-week-header h2 {
+  font-size: 1.05rem;
+  margin: 0;
+  letter-spacing: .01em;
+}
+
+.new-this-week-count {
+  font-size: .78rem;
+  color: var(--muted);
+  font-family: var(--font-data);
+}
+
+.new-this-week-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: .75rem;
+}
+
+.new-this-week-empty,
+.new-this-week-more {
+  margin: .25rem 0 0;
+  font-size: .85rem;
+  color: var(--muted);
+}
+
 @media (max-width: 640px) {
   .site-header { padding: 1.4rem 1rem 1rem; }
   main { padding: 0 1rem 2.5rem; }

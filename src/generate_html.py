@@ -2,12 +2,16 @@
 
 import json
 import shutil
-from datetime import datetime
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from src.models import FreeModel, coding_index_color, humanize_tokens, reasoning_summary
+
+NEW_WINDOW_DAYS = 7
+MAX_NEW_SHOWN = 6
+EPOCH = datetime.fromtimestamp(0, tz=UTC)
 
 TEMPLATES_DIR = Path(__file__).parent / "templates"
 ASSETS_DIR = TEMPLATES_DIR / "assets"
@@ -45,10 +49,10 @@ def load_models() -> list[FreeModel]:
     return models
 
 
-def get_last_updated() -> str:
-    """Get the last updated timestamp."""
+def get_last_updated() -> tuple[str, str]:
+    """Return (human-readable UTC string, ISO-8601 UTC string) for the sync time."""
     if not MODELS_JSON_PATH.exists():
-        return "Unknown"
+        return "Unknown", ""
 
     with open(MODELS_JSON_PATH) as f:
         data = json.load(f)
@@ -57,16 +61,31 @@ def get_last_updated() -> str:
     if fetched_at:
         try:
             dt = datetime.fromisoformat(fetched_at)
-            return dt.strftime("%B %d, %Y at %H:%M UTC")
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=UTC)
+            return dt.strftime("%B %d, %Y at %H:%M UTC"), dt.astimezone(UTC).strftime(
+                "%Y-%m-%dT%H:%M:%SZ"
+            )
         except ValueError:
             pass
-    return "Unknown"
+    return "Unknown", ""
+
+
+def get_new_this_week(models: list[FreeModel]) -> list[FreeModel]:
+    """Return models released within the last NEW_WINDOW_DAYS, sorted by rank."""
+    cutoff = datetime.now(UTC) - timedelta(days=NEW_WINDOW_DAYS)
+    fresh = [m for m in models if m.release_date >= cutoff and m.release_date > EPOCH]
+    fresh.sort(key=lambda m: m.rank)
+    return fresh
 
 
 def main() -> None:
     """Generate index.html from template."""
     models = load_models()
-    last_updated = get_last_updated()
+    last_updated_human, last_updated_iso = get_last_updated()
+    new_this_week = get_new_this_week(models)
+    shown_new = new_this_week[:MAX_NEW_SHOWN]
+    hidden_new_count = max(0, len(new_this_week) - len(shown_new))
 
     env = Environment(
         loader=FileSystemLoader(TEMPLATES_DIR),
@@ -83,8 +102,12 @@ def main() -> None:
 
     html = template.render(
         models=models,
-        last_updated=last_updated,
+        last_updated=last_updated_human,
+        last_updated_iso=last_updated_iso,
         total_count=len(models),
+        new_this_week=shown_new,
+        new_this_week_total=len(new_this_week),
+        new_this_week_hidden=hidden_new_count,
         github_username="dave-atx",
         repo_name="openrouter-tracker",
         modality_list=modalities_present(models),

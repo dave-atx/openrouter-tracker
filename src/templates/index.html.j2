@@ -105,7 +105,7 @@
       <p class="subtitle">Free models ranked by coding capability (<a href="https://artificialanalysis.ai" target="_blank" rel="noopener">Artificial Analysis</a> Coding Index)</p>
       <div class="meta-row">
         <span>{{ total_count }} models</span>
-        <span>Synced {{ last_updated }}</span>
+        <span><time id="synced-at" datetime="{{ last_updated_iso }}" title="{{ last_updated_iso }}">Synced {{ last_updated }}</time></span>
         <a href="atom.xml">Atom feed</a>
         <a href="https://github.com/{{ github_username }}/{{ repo_name }}" target="_blank" rel="noopener">Source</a>
         <a href="https://openrouter.ai/models" target="_blank" rel="noopener">OpenRouter</a>
@@ -114,6 +114,25 @@
   </header>
 
   <main>
+    <section class="new-this-week" aria-labelledby="new-this-week-heading">
+      <div class="new-this-week-header">
+        <h2 id="new-this-week-heading">New this week</h2>
+        <span class="new-this-week-count">{% if new_this_week_total > 0 %}{{ new_this_week_total }} added{% else %}none added{% endif %}</span>
+      </div>
+      {% if new_this_week %}
+      <div class="new-this-week-grid">
+        {% for model in new_this_week %}
+        {{ model_card(model) }}
+        {% endfor %}
+      </div>
+      {% if new_this_week_hidden > 0 %}
+      <p class="new-this-week-more">+{{ new_this_week_hidden }} more — see full list below.</p>
+      {% endif %}
+      {% else %}
+      <p class="new-this-week-empty">Nothing new this week.</p>
+      {% endif %}
+    </section>
+
     <div class="browser">
       <search class="toolbar" aria-label="Filter models">
         <div class="search-field">
@@ -189,6 +208,18 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copied</div>
 
+  <script>
+    (function () {
+      var el = document.getElementById('synced-at');
+      if (!el || !el.getAttribute('datetime')) return;
+      var d = new Date(el.getAttribute('datetime'));
+      if (isNaN(d.getTime())) return;
+      var pad = function (n) { return n < 10 ? '0' + n : '' + n; };
+      var local = d.toLocaleDateString(undefined, { year: 'numeric', month: 'long', day: 'numeric' })
+        + ' at ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+      el.textContent = 'Synced ' + local;
+    })();
+  </script>
   <script src="assets/app.js"></script>
 </body>
 </html>
