@@ -26,7 +26,7 @@ https://dave-atx.github.io/openrouter-tracker/atom.xml
 
 ### Prerequisites
 
-- Python 3.14+
+- Python 3.13+
 - [uv](https://github.com/astral-sh/uv) (fast Python package manager)
 
 ### Setup

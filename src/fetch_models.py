@@ -2,10 +2,13 @@
 
 import asyncio
 import json
+from collections.abc import Awaitable, Callable
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Any
 
 import httpx
+from pydantic import ValidationError
 
 from src.models import FreeModel
 
@@ -20,10 +23,32 @@ async def fetch_endpoints(client: httpx.AsyncClient, details_url: str) -> dict |
     try:
         resp = await client.get(f"https://openrouter.ai{details_url}")
         resp.raise_for_status()
+        return resp.json()
     except (httpx.HTTPError, json.JSONDecodeError) as e:
         print(f"Warning: Failed to fetch endpoints for {details_url}: {e}")
         return None
-    return resp.json()
+
+
+async def _fetch_with_retry(
+    method: Callable[..., Awaitable[httpx.Response]],
+    url: str,
+    *,
+    retries: int = 3,
+    **kwargs: Any,
+) -> httpx.Response:
+    """Fetch with exponential backoff retry."""
+    last_exc: Exception | None = None
+    for attempt in range(retries):
+        try:
+            resp = await method(url, **kwargs)
+            resp.raise_for_status()
+            return resp
+        except (httpx.HTTPError, httpx.TimeoutException) as e:
+            last_exc = e
+            if attempt < retries - 1:
+                await asyncio.sleep(2**attempt)
+    assert last_exc is not None
+    raise last_exc
 
 
 async def fetch_token_volumes(client: httpx.AsyncClient) -> dict[str, int]:
@@ -101,14 +126,14 @@ def parse_token_volumes(payload: dict, target_date: str | None = None) -> dict[s
 
 def compute_performance_metrics(
     endpoints_data: dict | None,
-) -> tuple[float | None, float | None, float | None, int | None]:
+) -> tuple[float | None, float | None, float | None]:
     """Compute aggregated performance metrics from endpoints."""
     if not endpoints_data:
-        return None, None, None, None
+        return None, None, None
 
     endpoints = endpoints_data.get("data", {}).get("endpoints", [])
     if not endpoints:
-        return None, None, None, None
+        return None, None, None
 
     latencies = []
     throughputs = []
@@ -130,7 +155,7 @@ def compute_performance_metrics(
     avg_throughput = sum(throughputs) / len(throughputs) if throughputs else None
     error_rate = (100 - sum(uptimes) / len(uptimes)) if uptimes else None
 
-    return avg_latency, avg_throughput, error_rate, None
+    return avg_latency, avg_throughput, error_rate
 
 
 async def fetch_free_models() -> list[FreeModel]:
@@ -143,30 +168,39 @@ async def fetch_free_models() -> list[FreeModel]:
 
     models = []
     async with httpx.AsyncClient(timeout=30.0) as client:
-        resp = await client.get(OPENROUTER_MODELS_URL, params=params)
-        resp.raise_for_status()
-        data = resp.json()
-
+        data = await _fetch_with_retry(client.get, OPENROUTER_MODELS_URL, params=params)
+        data = data.json()
         for m in data.get("data", []):
-            # Filter: only truly free (prompt=0 AND completion=0)
             pricing = m.get("pricing", {})
             if pricing.get("prompt") != "0" or pricing.get("completion") != "0":
                 continue
 
-            # Create FreeModel with all data
-            model = FreeModel(**m)
+            try:
+                model = FreeModel(**m)
+            except ValidationError as e:
+                print(f"Warning: Skipping model due to validation error: {e}")
+                continue
 
-            # Fetch endpoints for performance metrics
-            if model.links and model.links.details:
-                endpoints_data = await fetch_endpoints(client, model.links.details)
-                avg_latency, avg_throughput, error_rate, _ = compute_performance_metrics(
-                    endpoints_data
+            models.append(model)
+
+        # Fetch endpoints for performance metrics in parallel
+        tasks = [
+            (model, model.links.details) for model in models if model.links and model.links.details
+        ]
+        if tasks:
+            endpoints_results = await asyncio.gather(
+                *[fetch_endpoints(client, url) for _, url in tasks],
+                return_exceptions=True,
+            )
+            for (model, _), result in zip(tasks, endpoints_results):
+                if isinstance(result, Exception):
+                    continue
+                avg_latency, avg_throughput, error_rate = compute_performance_metrics(
+                    result if isinstance(result, dict) else None
                 )
                 model.avg_latency_ms = avg_latency
                 model.avg_throughput_tps = avg_throughput
                 model.error_rate_pct = error_rate
-
-            models.append(model)
 
         # Token volumes come from a separate call (single request, all models).
         volumes = await fetch_token_volumes(client)
@@ -176,8 +210,8 @@ async def fetch_free_models() -> list[FreeModel]:
     models.sort(
         key=lambda m: (
             m.coding_index is None,
-            -(m.coding_index or -1),
-            -(m.intelligence_index or -1),
+            -(m.coding_index if m.coding_index is not None else 0),
+            -(m.intelligence_index if m.intelligence_index is not None else 0),
         )
     )
 

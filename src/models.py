@@ -1,6 +1,9 @@
 """Pydantic models for OpenRouter free models data."""
 
-from datetime import UTC, datetime
+import json
+from datetime import UTC, date, datetime
+from pathlib import Path
+from typing import Any
 
 from pydantic import BaseModel, Field
 
@@ -145,6 +148,8 @@ MODALITY_ICONS = {
     "file": "📎 File",
 }
 
+MODELS_JSON_PATH = Path(__file__).parent.parent / "models.json"
+
 
 def get_modality_badges(input_modalities: list[str]) -> list[str]:
     """Convert input modalities to display badges."""
@@ -169,22 +174,23 @@ def is_expired(expiration_date: str | None) -> bool:
     if not expiration_date:
         return False
     try:
-        exp = datetime.strptime(expiration_date, "%Y-%m-%d").replace(tzinfo=UTC)
-        return exp < datetime.now(UTC)
-    except ValueError:
+        parts = expiration_date.split("-")
+        exp = date(int(parts[0]), int(parts[1]), int(parts[2]))
+        return exp < datetime.now(UTC).date()
+    except (ValueError, IndexError):
         return False
 
 
 def humanize_tokens(n: int) -> str:
     """Convert token count to human-readable string."""
     if n >= 1_000_000_000_000:
-        return f"{n / 1_000_000_000_000:.1f}T".rstrip("0").rstrip(".")
+        return f"{n / 1_000_000_000_000:.1f}T"
     if n >= 1_000_000_000:
-        return f"{n / 1_000_000_000:.1f}B".rstrip("0").rstrip(".")
+        return f"{n / 1_000_000_000:.1f}B"
     if n >= 1_000_000:
-        return f"{n / 1_000_000:.1f}M".rstrip("0").rstrip(".")
+        return f"{n / 1_000_000:.1f}M"
     if n >= 1_000:
-        return f"{n / 1_000:.1f}K".rstrip("0").rstrip(".")
+        return f"{n / 1_000:.1f}K"
     return str(n)
 
 
@@ -214,3 +220,50 @@ def reasoning_summary(reasoning: ModelReasoning | None) -> str:
         efforts = ", ".join(reasoning.supported_efforts)
         parts.append(f"Efforts: {efforts}")
     return "; ".join(parts)
+
+
+def load_models() -> list[FreeModel]:
+    """Load models from models.json."""
+    if not MODELS_JSON_PATH.exists():
+        return []
+
+    with open(MODELS_JSON_PATH) as f:
+        data = json.load(f)
+
+    models = []
+    for m in data.get("models", []):
+        model = FreeModel(**m)
+        models.append(model)
+    return models
+
+
+def get_fetched_at(path: Path | None = None) -> datetime:
+    """Get the fetch timestamp from models.json."""
+    path = path or MODELS_JSON_PATH
+    if not path.exists():
+        return datetime.now(UTC)
+
+    with open(path) as f:
+        data = json.load(f)
+
+    fetched_at = data.get("fetched_at")
+    if fetched_at:
+        try:
+            dt = datetime.fromisoformat(fetched_at)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=UTC)
+            return dt
+        except ValueError:
+            pass
+    return datetime.now(UTC)
+
+
+def load_json_file(path: Path) -> Any:
+    """Load JSON from a file path, returning empty dict on failure."""
+    if not path.exists():
+        return {}
+    try:
+        with open(path) as f:
+            return json.load(f)
+    except (json.JSONDecodeError, OSError):
+        return {}

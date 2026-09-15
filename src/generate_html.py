@@ -1,13 +1,19 @@
 """Generate HTML page from models data."""
 
-import json
 import shutil
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from src.models import FreeModel, coding_index_color, humanize_tokens, reasoning_summary
+from src.models import (
+    FreeModel,
+    coding_index_color,
+    get_fetched_at,
+    humanize_tokens,
+    load_models,
+    reasoning_summary,
+)
 
 NEW_WINDOW_DAYS = 7
 MAX_NEW_SHOWN = 6
@@ -34,41 +40,13 @@ def modalities_present(models: list[FreeModel]) -> list[str]:
     return [m for m in MODALITY_ORDER if m in seen]
 
 
-def load_models() -> list[FreeModel]:
-    """Load models from models.json."""
-    if not MODELS_JSON_PATH.exists():
-        return []
-
-    with open(MODELS_JSON_PATH) as f:
-        data = json.load(f)
-
-    models = []
-    for m in data.get("models", []):
-        model = FreeModel(**m)
-        models.append(model)
-    return models
-
-
 def get_last_updated() -> tuple[str, str]:
     """Return (human-readable UTC string, ISO-8601 UTC string) for the sync time."""
     if not MODELS_JSON_PATH.exists():
         return "Unknown", ""
 
-    with open(MODELS_JSON_PATH) as f:
-        data = json.load(f)
-
-    fetched_at = data.get("fetched_at")
-    if fetched_at:
-        try:
-            dt = datetime.fromisoformat(fetched_at)
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=UTC)
-            return dt.strftime("%B %d, %Y at %H:%M UTC"), dt.astimezone(UTC).strftime(
-                "%Y-%m-%dT%H:%M:%SZ"
-            )
-        except ValueError:
-            pass
-    return "Unknown", ""
+    dt = get_fetched_at(MODELS_JSON_PATH)
+    return dt.strftime("%B %d, %Y at %H:%M UTC"), dt.astimezone(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
 def get_new_this_week(models: list[FreeModel]) -> list[FreeModel]:

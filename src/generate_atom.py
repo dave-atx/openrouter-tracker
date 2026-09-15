@@ -1,12 +1,17 @@
 """Generate Atom 1.0 feed from models data."""
 
 import json
-from datetime import UTC, datetime
+from datetime import UTC
 from pathlib import Path
 
 from feedgen.feed import FeedGenerator
 
-from src.models import FreeModel, humanize_tokens, reasoning_summary
+from src.models import (
+    FreeModel,
+    get_fetched_at,
+    humanize_tokens,
+    reasoning_summary,
+)
 
 DOCS_DIR = Path(__file__).parent.parent / "docs"
 CHANGES_JSON_PATH = Path(__file__).parent.parent / "docs" / "changes.json"
@@ -27,39 +32,11 @@ def load_changes() -> dict:
         return json.load(f)
 
 
-def load_models() -> list[FreeModel]:
-    """Load models from models.json."""
-    if not MODELS_JSON_PATH.exists():
-        return []
-
-    with open(MODELS_JSON_PATH) as f:
-        data = json.load(f)
-
-    models = []
-    for m in data.get("models", []):
-        model = FreeModel(**m)
-        models.append(model)
-    return models
-
-
-def get_fetched_at() -> datetime:
-    """Get the fetch timestamp."""
-    if not MODELS_JSON_PATH.exists():
-        return datetime.now(UTC)
-
-    with open(MODELS_JSON_PATH) as f:
-        data = json.load(f)
-
-    fetched_at = data.get("fetched_at")
-    if fetched_at:
-        try:
-            dt = datetime.fromisoformat(fetched_at)
-            if dt.tzinfo is None:
-                dt = dt.replace(tzinfo=UTC)
-            return dt
-        except ValueError:
-            pass
-    return datetime.now(UTC)
+def _is_date_slug(s: str) -> bool:
+    """Check if a string looks like YYYYMMDD."""
+    if len(s) != 8:
+        return False
+    return s.isdigit()
 
 
 def create_feed_entry(fg: FeedGenerator, model: FreeModel, is_new: bool = True) -> None:
@@ -71,10 +48,13 @@ def create_feed_entry(fg: FeedGenerator, model: FreeModel, is_new: bool = True) 
         title += " [Updated]"
     entry.title(title)
 
-    entry.link(href=f"https://openrouter.ai/{model.canonical_slug}")
+    entry.link(href=model.openrouter_url)
 
-    # Use canonical_slug date for ID
-    entry.id(f"tag:openrouter.ai,{model.canonical_slug.split('-')[-1]}:{model.id}")
+    # Use canonical_slug date for ID (fall back to model id if no date in slug)
+    slug_date = model.canonical_slug.split("-")[-1]
+    if not _is_date_slug(slug_date):
+        slug_date = model.id.replace("/", "-")
+    entry.id(f"tag:openrouter.ai,{slug_date}:{model.id}")
 
     # Updated: release date for new, fetch time for updates
     updated = model.release_date.replace(tzinfo=UTC) if is_new else get_fetched_at()
