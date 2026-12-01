@@ -8,7 +8,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from src.models import (
     FreeModel,
-    coding_index_color,
+    engineering_index_color,
     get_fetched_at,
     humanize_tokens,
     load_models,
@@ -72,9 +72,9 @@ def main() -> None:
 
     # Add custom filters and globals
     env.filters["humanize_tokens"] = humanize_tokens
-    env.filters["coding_index_color"] = coding_index_color
+    env.filters["engineering_index_color"] = engineering_index_color
     env.filters["reasoning_summary"] = reasoning_summary
-    env.globals["coding_index_color"] = coding_index_color
+    env.globals["engineering_index_color"] = engineering_index_color
 
     template = env.get_template("index.html.j2")
 

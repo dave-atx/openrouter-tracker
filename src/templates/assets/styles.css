@@ -364,7 +364,7 @@ tr.expired .model-name, .card.expired .model-name { text-decoration: line-throug
   white-space: nowrap;
 }
 
-.badge-coding {
+.badge-engineering {
   display: inline-flex;
   align-items: center;
   font-family: var(--font-data);
@@ -375,10 +375,10 @@ tr.expired .model-name, .card.expired .model-name { text-decoration: line-throug
   padding-left: .45rem;
 }
 
-.badge-coding.high { color: var(--tier-good); }
-.badge-coding.medium { color: var(--tier-mid); }
-.badge-coding.low { color: var(--tier-bad); }
-.badge-coding.na { color: var(--muted); border-color: var(--line); }
+.badge-engineering.high { color: var(--tier-good); }
+.badge-engineering.medium { color: var(--tier-mid); }
+.badge-engineering.low { color: var(--tier-bad); }
+.badge-engineering.na { color: var(--muted); border-color: var(--line); }
 
 /* ---------------------------------- disclosure ---------------------------------- */
 

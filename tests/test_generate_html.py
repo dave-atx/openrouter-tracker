@@ -16,7 +16,7 @@ from src.models import (
     ModelArchitecture,
     ModelPricing,
     TopProviderInfo,
-    coding_index_color,
+    engineering_index_color,
     humanize_tokens,
     reasoning_summary,
 )
@@ -28,7 +28,7 @@ def _make_model(
     slug: str,
     name: str | None = None,
     *,
-    coding_index: float | None = 50.0,
+    engineering_index: float | None = 50.0,
     rank: int = 1,
     expired: bool = False,
 ) -> FreeModel:
@@ -63,9 +63,9 @@ def _render(**ctx) -> str:
         autoescape=select_autoescape(["html", "xml"]),
     )
     env.filters["humanize_tokens"] = humanize_tokens
-    env.filters["coding_index_color"] = coding_index_color
+    env.filters["engineering_index_color"] = engineering_index_color
     env.filters["reasoning_summary"] = reasoning_summary
-    env.globals["coding_index_color"] = coding_index_color
+    env.globals["engineering_index_color"] = engineering_index_color
     defaults: dict = {
         "models": [],
         "last_updated": "Unknown",

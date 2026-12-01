@@ -159,10 +159,9 @@ def compute_performance_metrics(
 
 
 async def fetch_free_models() -> list[FreeModel]:
-    """Fetch all free models from OpenRouter, sorted by coding_index desc."""
+    """Fetch all free models from OpenRouter, sorted by engineering_index desc."""
     params = {
         "max_price": 0,
-        "sort": "coding-high-to-low",
         "limit": 1000,
     }
 
@@ -206,11 +205,11 @@ async def fetch_free_models() -> list[FreeModel]:
         volumes = await fetch_token_volumes(client)
         attach_token_volumes(models, volumes)
 
-    # Sort: coding_index desc (None last), then intelligence_index desc
+    # Sort: engineering_index desc (None last), then intelligence_index desc
     models.sort(
         key=lambda m: (
-            m.coding_index is None,
-            -(m.coding_index if m.coding_index is not None else 0),
+            m.engineering_index is None,
+            -(m.engineering_index if m.engineering_index is not None else 0),
             -(m.intelligence_index if m.intelligence_index is not None else 0),
         )
     )
@@ -273,15 +272,19 @@ def detect_changes(
             changes["new"].append(model)
         else:
             old_model = old_map[mid]
-            # Significant change: coding_index change >= 5, or context change >= 10%
-            coding_diff = abs((model.coding_index or 0) - (old_model.coding_index or 0))
+            # Significant change: engineering_index change >= 5, or context change >= 10%.
+            # Only compare scores when both runs have one, so a missing score (or a
+            # baseline saved before the field existed) isn't read as a jump from 0.
+            score_diff = 0.0
+            if model.engineering_index is not None and old_model.engineering_index is not None:
+                score_diff = abs(model.engineering_index - old_model.engineering_index)
             context_diff = 0
             if old_model.context_length > 0:
                 context_diff = (
                     abs(model.context_length - old_model.context_length) / old_model.context_length
                 )
 
-            if coding_diff >= 5 or context_diff >= 0.1:
+            if score_diff >= 5 or context_diff >= 0.1:
                 changes["updated"].append(model)
 
     for mid, old_model in old_map.items():

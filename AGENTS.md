@@ -36,9 +36,9 @@ cd docs && python -m http.server 8000
 ## Key Behaviors
 
 - **Free model filter**: Only `pricing.prompt == "0" AND pricing.completion == "0"`
-- **Sort order**: `coding_index` desc (None last), then `intelligence_index` desc
+- **Sort order**: `engineering_index` desc (None last), then `intelligence_index` desc
 - **OpenRouter URL**: `https://openrouter.ai/{model.id}` (not canonical_slug)
-- **Change detection**: coding_index Δ≥5 OR context_length Δ≥10%
+- **Change detection**: engineering_index Δ≥5 (only when both runs have a score) OR context_length Δ≥10%
 - **Error rate**: computed from `uptime_last_30m` (100 - avg uptime)
 - **Token volume (24h)**: Source is `https://openrouter.ai/api/frontend/v1/rankings/models` (public, no auth). Sum of `total_prompt_tokens + total_completion_tokens + total_native_tokens_reasoning` for the most recent date with data, restricted to `variant == "free"`. The rankings API publishes with ~1 day lag, so "today" is usually empty — we fall back to the most recent available date.
 - **Throughput/Latency**: Always N/A (endpoints API returns null)

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="description" content="Track free models on OpenRouter, ranked by coding capability">
+  <meta name="description" content="Track free models on OpenRouter, ranked by engineering capability">
   <title>OpenRouter Free Models Tracker</title>
   <link rel="alternate" type="application/atom+xml" title="OpenRouter Free Models Feed" href="atom.xml">
   <link rel="stylesheet" href="assets/styles.css">
@@ -16,8 +16,8 @@
 </button>
 {%- endmacro %}
 
-{% macro coding_badge(model) -%}
-<span class="badge-coding {{ model.coding_index | coding_index_color }}">{% if model.coding_index is not none %}{{ "%.1f"|format(model.coding_index) }}{% else %}N/A{% endif %}</span>
+{% macro engineering_badge(model) -%}
+<span class="badge-engineering {{ model.engineering_index | engineering_index_color }}">{% if model.engineering_index is not none %}{{ "%.1f"|format(model.engineering_index) }}{% else %}N/A{% endif %}</span>
 {%- endmacro %}
 
 {% macro modality_badges(model) -%}
@@ -47,7 +47,7 @@
     data-modalities="{{ model.architecture.input_modalities | join(',') }}"
     data-expired="{{ 'true' if model.is_expired else 'false' }}"
     data-rank="{{ model.rank }}"
-    data-coding="{{ model.coding_index if model.coding_index is not none else -1 }}"
+    data-engineering="{{ model.engineering_index if model.engineering_index is not none else -1 }}"
     data-context="{{ model.context_length }}"
     data-tokens="{{ model.token_volume_24h if model.token_volume_24h is not none else -1 }}"
     data-released="{{ model.release_date.timestamp() }}">
@@ -60,7 +60,7 @@
     <span class="model-id">{{ model.id }} {{ copy_button(model) }}</span>
     {{ details_block(model) }}
   </td>
-  <td>{{ coding_badge(model) }}</td>
+  <td>{{ engineering_badge(model) }}</td>
   <td class="ctx">{{ model.context_length | humanize_tokens }}</td>
   <td class="tok">{% if model.token_volume_24h is not none %}{{ model.token_volume_24h | humanize_tokens }}{% else %}N/A{% endif %}</td>
   <td>{{ modality_badges(model) }}</td>
@@ -75,13 +75,13 @@
     data-modalities="{{ model.architecture.input_modalities | join(',') }}"
     data-expired="{{ 'true' if model.is_expired else 'false' }}"
     data-rank="{{ model.rank }}"
-    data-coding="{{ model.coding_index if model.coding_index is not none else -1 }}"
+    data-engineering="{{ model.engineering_index if model.engineering_index is not none else -1 }}"
     data-context="{{ model.context_length }}"
     data-tokens="{{ model.token_volume_24h if model.token_volume_24h is not none else -1 }}"
     data-released="{{ model.release_date.timestamp() }}">
   <div class="card-top">
     <span class="rank-num">{{ model.rank }}</span>
-    {{ coding_badge(model) }}
+    {{ engineering_badge(model) }}
   </div>
   <div class="model-name-row">
     <a class="model-name" href="{{ model.openrouter_url }}" target="_blank" rel="noopener">{{ model.name }}</a>
@@ -102,7 +102,7 @@
     <div class="header-inner">
       <p class="kicker">openrouter // free</p>
       <h1>Free Models</h1>
-      <p class="subtitle">Free models ranked by coding capability (<a href="https://artificialanalysis.ai" target="_blank" rel="noopener">Artificial Analysis</a> Coding Index)</p>
+      <p class="subtitle">Free models ranked by engineering capability (<a href="https://artificialanalysis.ai" target="_blank" rel="noopener">Artificial Analysis</a> Engineering Index)</p>
       <div class="meta-row">
         <span>{{ total_count }} models</span>
         <span><time id="synced-at" datetime="{{ last_updated_iso }}" title="{{ last_updated_iso }}">Synced {{ last_updated }}</time></span>
@@ -152,7 +152,7 @@
           <label for="sort-select">Sort</label>
           <select id="sort-select">
             <option value="rank-asc">Rank</option>
-            <option value="coding-desc">Coding, high&rarr;low</option>
+            <option value="engineering-desc">Engineering, high&rarr;low</option>
             <option value="context-desc">Context, high&rarr;low</option>
             <option value="tokens-desc">Tokens (24h), high&rarr;low</option>
             <option value="released-desc">Released, newest</option>
@@ -170,7 +170,7 @@
             <tr>
               <th data-sort="rank" class="sorted-asc" tabindex="0">#</th>
               <th data-sort="name" tabindex="0">Model</th>
-              <th data-sort="coding" tabindex="0">Coding</th>
+              <th data-sort="engineering" tabindex="0">Engineering</th>
               <th data-sort="context" tabindex="0">Context</th>
               <th data-sort="tokens" tabindex="0">Tokens (24h)</th>
               <th>Modalities</th>

@@ -31,7 +31,7 @@ class AABenchmarkEntry(BaseModel):
     """Artificial Analysis benchmark entry."""
 
     agentic_index: float | None = None
-    coding_index: float | None = None
+    engineering_index: float | None = None
     intelligence_index: float | None = None
 
 
@@ -101,7 +101,7 @@ class FreeModel(BaseModel):
     per_request_limits: dict | None = None
 
     release_date: datetime = Field(default_factory=lambda: datetime.fromtimestamp(0, tz=UTC))
-    coding_index: float | None = None
+    engineering_index: float | None = None
     intelligence_index: float | None = None
     is_expired: bool = False
     modalities_badges: list[str] = []
@@ -121,7 +121,7 @@ class FreeModel(BaseModel):
         self.release_date = parse_slug_date(self.canonical_slug)
 
         if self.benchmarks and self.benchmarks.artificial_analysis:
-            self.coding_index = self.benchmarks.artificial_analysis.coding_index
+            self.engineering_index = self.benchmarks.artificial_analysis.engineering_index
             self.intelligence_index = self.benchmarks.artificial_analysis.intelligence_index
 
         self.is_expired = is_expired(self.expiration_date)
@@ -194,13 +194,13 @@ def humanize_tokens(n: int) -> str:
     return str(n)
 
 
-def coding_index_color(coding_index: float | None) -> str:
-    """Get CSS color class for coding index."""
-    if coding_index is None:
+def engineering_index_color(engineering_index: float | None) -> str:
+    """Get CSS color class for engineering index."""
+    if engineering_index is None:
         return "na"
-    if coding_index >= 60:
+    if engineering_index >= 60:
         return "high"
-    if coding_index >= 40:
+    if engineering_index >= 40:
         return "medium"
     return "low"
 

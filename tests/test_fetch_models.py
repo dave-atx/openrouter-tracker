@@ -3,7 +3,7 @@
 import json
 from pathlib import Path
 
-from src.fetch_models import attach_token_volumes, parse_token_volumes
+from src.fetch_models import attach_token_volumes, detect_changes, parse_token_volumes
 from src.models import FreeModel
 
 FIXTURE = Path(__file__).parent / "fixtures" / "rankings_sample.json"
@@ -75,8 +75,13 @@ def test_uses_most_recent_date_when_target_date_missing() -> None:
     assert "free-org/yesterday-20260101" not in result
 
 
-def _make_model(slug: str, id_: str | None = None) -> FreeModel:
+def _make_model(
+    slug: str, id_: str | None = None, engineering_index: float | None = None
+) -> FreeModel:
     """Build a minimal FreeModel with just enough to exercise attachment."""
+    benchmarks = None
+    if engineering_index is not None:
+        benchmarks = {"artificial_analysis": {"engineering_index": engineering_index}}
     return FreeModel(
         id=id_ or slug,
         canonical_slug=slug,
@@ -91,6 +96,7 @@ def _make_model(slug: str, id_: str | None = None) -> FreeModel:
         },
         pricing={"prompt": "0", "completion": "0"},
         top_provider={"is_moderated": False},
+        benchmarks=benchmarks,
     )
 
 
@@ -112,3 +118,23 @@ def test_attach_token_volumes_leaves_missing_models_unchanged() -> None:
     attach_token_volumes([model], {"org/other-20260101": 9999})
 
     assert model.token_volume_24h == 42
+
+
+def test_engineering_index_comes_from_artificial_analysis() -> None:
+    assert _make_model("org/a", engineering_index=42.5).engineering_index == 42.5
+    assert _make_model("org/b").engineering_index is None
+
+
+def test_detect_changes_flags_large_score_change() -> None:
+    old = [_make_model("org/a", engineering_index=30.0)]
+    new = [_make_model("org/a", engineering_index=36.0)]
+
+    assert [m.id for m in detect_changes(old, new)["updated"]] == ["org/a"]
+
+
+def test_detect_changes_ignores_missing_baseline_score() -> None:
+    """A baseline without a score (e.g. saved before the field existed) isn't a jump from 0."""
+    old = [_make_model("org/a")]
+    new = [_make_model("org/a", engineering_index=50.0)]
+
+    assert detect_changes(old, new)["updated"] == []

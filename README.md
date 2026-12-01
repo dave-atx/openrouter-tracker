@@ -1,12 +1,12 @@
 # OpenRouter Free Models Tracker
 
-A static site that tracks free models on OpenRouter, ranked by coding capability (Artificial Analysis Coding Index), with an Atom feed for new/updated models.
+A static site that tracks free models on OpenRouter, ranked by engineering capability (Artificial Analysis Engineering Index), with an Atom feed for new/updated models.
 
 ## Features
 
 - **Live data** from OpenRouter API (`/api/v1/models`)
 - **Free models only** (prompt=0 AND completion=0)
-- **Ranked by coding ability** using Artificial Analysis Coding Index
+- **Ranked by engineering ability** using Artificial Analysis Engineering Index
 - **Responsive table** with sortable columns
 - **Dark mode** (auto-detects OS preference)
 - **Apple-optimized** system fonts (San Francisco on macOS/iOS)
@@ -93,9 +93,9 @@ The workflow (`.github/workflows/update-models.yml`):
 
 Each model includes:
 
-- **Rank** (by coding_index desc)
+- **Rank** (by engineering_index desc)
 - **Name & ID** (copyable)
-- **Coding Index** (Artificial Analysis, color-coded)
+- **Engineering Index** (Artificial Analysis, color-coded)
 - **Intelligence Index** (Artificial Analysis)
 - **Context Length** (humanized: 128K, 1M, etc.)
 - **Modalities** (badges: 📝 Text, 🖼️ Image, 🎥 Video, 🔊 Audio)
@@ -108,7 +108,7 @@ Each model includes:
 
 The feed includes:
 - New free models
-- Significant updates (coding_index change ≥5, or context_length change ≥10%)
+- Significant updates (engineering_index change ≥5, or context_length change ≥10%)
 - Each entry: title, link to OpenRouter, summary with key specs
 
 ## License

@@ -64,7 +64,7 @@ def create_feed_entry(fg: FeedGenerator, model: FreeModel, is_new: bool = True) 
     summary_parts = [
         f"<p>{model.description}</p>",
         "<ul>",
-        f"<li><strong>Coding Index:</strong> {model.coding_index if model.coding_index is not None else 'N/A'}</li>",
+        f"<li><strong>Engineering Index:</strong> {model.engineering_index if model.engineering_index is not None else 'N/A'}</li>",
         f"<li><strong>Intelligence Index:</strong> {model.intelligence_index if model.intelligence_index is not None else 'N/A'}</li>",
         f"<li><strong>Context Length:</strong> {humanize_tokens(model.context_length)} tokens</li>",
         f"<li><strong>Modalities:</strong> {', '.join(model.modalities_badges)}</li>",
