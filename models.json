@@ -1,227 +1,14 @@
 {
-  "fetched_at": "2026-09-04T18:35:38.120785+00:00",
-  "count": 21,
+  "fetched_at": "2026-12-01T04:53:28.288925+00:00",
+  "count": 12,
   "models": [
     {
-      "id": "z-ai/glm-5.2:free",
-      "canonical_slug": "z-ai/glm-5.2-20260616",
-      "name": "Z.ai: GLM 5.2 (free)",
-      "created": 1781631930,
-      "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering,...",
-      "context_length": 256000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 256000,
-        "is_moderated": false,
-        "max_completion_tokens": 230400
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 45.7,
-          "coding_index": 68.8,
-          "intelligence_index": 52.6
-        },
-        "design_arena": [
-          {
-            "arena": "agents",
-            "category": "agenticgamedev",
-            "elo": 1209.0,
-            "rank": 10,
-            "win_rate": 49.4
-          },
-          {
-            "arena": "agents",
-            "category": "androidnative",
-            "elo": 1196.0,
-            "rank": 17,
-            "win_rate": 53.0
-          },
-          {
-            "arena": "agents",
-            "category": "fullstack",
-            "elo": 1263.0,
-            "rank": 10,
-            "win_rate": 61.4
-          },
-          {
-            "arena": "agents",
-            "category": "godotgamedev",
-            "elo": 1142.0,
-            "rank": 17,
-            "win_rate": 40.1
-          },
-          {
-            "arena": "agents",
-            "category": "htmlslides",
-            "elo": 1188.0,
-            "rank": 10,
-            "win_rate": 49.8
-          },
-          {
-            "arena": "agents",
-            "category": "mobileapps",
-            "elo": 1208.0,
-            "rank": 16,
-            "win_rate": 52.1
-          },
-          {
-            "arena": "agents",
-            "category": "python-pptxslides",
-            "elo": 1218.0,
-            "rank": 13,
-            "win_rate": 49.0
-          },
-          {
-            "arena": "agents",
-            "category": "webapps",
-            "elo": 1251.0,
-            "rank": 11,
-            "win_rate": 56.5
-          },
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1339.0,
-            "rank": 8,
-            "win_rate": 56.5
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1244.0,
-            "rank": 14,
-            "win_rate": 52.2
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1320.0,
-            "rank": 7,
-            "win_rate": 55.8
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1318.0,
-            "rank": 8,
-            "win_rate": 54.3
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1313.0,
-            "rank": 12,
-            "win_rate": 53.3
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1254.0,
-            "rank": 15,
-            "win_rate": 54.0
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1318.0,
-            "rank": 10,
-            "win_rate": 57.0
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1315.0,
-            "rank": 8,
-            "win_rate": 56.4
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "xhigh",
-          "high"
-        ],
-        "default_effort": "high",
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "zai-org/GLM-5.2",
-      "links": {
-        "details": "/api/v1/models/z-ai/glm-5.2-20260616/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "min_p",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "stop",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-06-16T00:00:00Z",
-      "coding_index": 68.8,
-      "intelligence_index": 52.6,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 1,
-      "openrouter_url": "https://openrouter.ai/z-ai/glm-5.2:free",
-      "three_d_elo": 1339.0,
-      "three_d_win_rate": 56.5,
-      "three_d_rank": 8,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.47693758977897005,
-      "token_volume_24h": 18700825013
-    },
-    {
-      "id": "minimax/minimax-m3:free",
-      "canonical_slug": "minimax/minimax-m3-20260531",
-      "name": "MiniMax: MiniMax M3 (free)",
-      "created": 1780245374,
-      "description": "MiniMax-M3 is a multimodal foundation model from MiniMax. It supports text, image, and video inputs with text output, a 1M-token context window, and is suited for long-horizon agentic work, coding,...",
-      "context_length": 1048576,
+      "id": "nvidia/nemotron-3.5-super-vl:free",
+      "canonical_slug": "nvidia/nemotron-3.5-super-vl-20261015",
+      "name": "NVIDIA: Nemotron 3.5 Super VL (free)",
+      "created": 1792076662,
+      "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video...",
+      "context_length": 1000000,
       "architecture": {
         "modality": "text+image+video->text",
         "input_modalities": [
@@ -242,121 +29,79 @@
         "image": "0"
       },
       "top_provider": {
-        "context_length": 1048576,
+        "context_length": 1000000,
         "is_moderated": false,
-        "max_completion_tokens": 943718
+        "max_completion_tokens": 131072
       },
       "benchmarks": {
         "artificial_analysis": {
-          "agentic_index": 36.1,
-          "coding_index": 58.6,
-          "intelligence_index": 45.4
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": 13.6
         },
         "design_arena": [
           {
             "arena": "agents",
-            "category": "agenticgamedev",
-            "elo": 1159.0,
-            "rank": 19,
-            "win_rate": 44.5
+            "category": "codetovideo",
+            "elo": 877.0,
+            "rank": 30,
+            "win_rate": 18.8
           },
           {
             "arena": "agents",
-            "category": "androidnative",
-            "elo": 1172.0,
-            "rank": 24,
-            "win_rate": 43.9
-          },
-          {
-            "arena": "agents",
-            "category": "fullstack",
-            "elo": 1223.0,
-            "rank": 16,
-            "win_rate": 49.5
-          },
-          {
-            "arena": "agents",
-            "category": "htmlslides",
-            "elo": 1184.0,
-            "rank": 11,
-            "win_rate": 45.6
-          },
-          {
-            "arena": "agents",
-            "category": "mobileapps",
-            "elo": 1197.0,
-            "rank": 20,
-            "win_rate": 46.4
-          },
-          {
-            "arena": "agents",
-            "category": "python-pptxslides",
-            "elo": 1240.0,
-            "rank": 10,
-            "win_rate": 49.4
-          },
-          {
-            "arena": "agents",
-            "category": "webapps",
-            "elo": 1231.0,
-            "rank": 18,
-            "win_rate": 49.0
+            "category": "pdf",
+            "elo": 1074.0,
+            "rank": 46,
+            "win_rate": 33.9
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1250.0,
-            "rank": 34,
-            "win_rate": 52.2
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1188.0,
-            "rank": 27,
-            "win_rate": 47.9
+            "elo": 1087.0,
+            "rank": 96,
+            "win_rate": 28.1
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1269.0,
-            "rank": 27,
-            "win_rate": 52.5
+            "elo": 1189.0,
+            "rank": 95,
+            "win_rate": 31.9
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1253.0,
-            "rank": 30,
-            "win_rate": 51.7
+            "elo": 1097.0,
+            "rank": 109,
+            "win_rate": 27.5
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1245.0,
-            "rank": 35,
-            "win_rate": 48.0
+            "elo": 1068.0,
+            "rank": 108,
+            "win_rate": 27.1
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1207.0,
-            "rank": 30,
-            "win_rate": 48.6
+            "elo": 1112.0,
+            "rank": 79,
+            "win_rate": 25.8
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1265.0,
-            "rank": 29,
-            "win_rate": 51.8
+            "elo": 1144.0,
+            "rank": 88,
+            "win_rate": 32.8
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1274.0,
-            "rank": 28,
-            "win_rate": 52.9
+            "elo": 1206.0,
+            "rank": 93,
+            "win_rate": 34.6
           }
         ]
       },
@@ -369,25 +114,19 @@
       },
       "expiration_date": null,
       "knowledge_cutoff": null,
-      "hugging_face_id": "MiniMaxAI/Minimax-M3",
+      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
       "links": {
-        "details": "/api/v1/models/minimax/minimax-m3-20260531/endpoints"
+        "details": "/api/v1/models/nvidia/nemotron-3.5-super-vl-20261015/endpoints"
       },
       "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
+      "default_parameters": {},
       "supported_parameters": [
         "include_reasoning",
         "max_tokens",
         "reasoning",
         "response_format",
         "seed",
+        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
@@ -395,431 +134,24 @@
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "2026-05-31T00:00:00Z",
-      "coding_index": 58.6,
-      "intelligence_index": 45.4,
+      "release_date": "2026-10-15T00:00:00Z",
+      "coding_index": null,
+      "intelligence_index": 13.6,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image",
         "\ud83c\udfa5 Video"
       ],
-      "rank": 2,
-      "openrouter_url": "https://openrouter.ai/minimax/minimax-m3:free",
-      "three_d_elo": 1250.0,
-      "three_d_win_rate": 52.2,
-      "three_d_rank": 34,
+      "rank": 1,
+      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
+      "three_d_elo": 1087.0,
+      "three_d_win_rate": 28.1,
+      "three_d_rank": 96,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.34700661359103435,
-      "token_volume_24h": 5151770633523
-    },
-    {
-      "id": "thinkingmachines/inkling-small:free",
-      "canonical_slug": "thinkingmachines/inkling-small-20260730",
-      "name": "Thinking Machines: Inkling Small (free)",
-      "created": 1785443117,
-      "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+audio->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "is_moderated": false,
-        "max_completion_tokens": 262144
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 31.9,
-          "coding_index": 52.9,
-          "intelligence_index": 41.2
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high",
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "thinkingmachines/Inkling-Small",
-      "links": {
-        "details": "/api/v1/models/thinkingmachines/inkling-small-20260730/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "seed",
-        "stop",
-        "temperature",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-07-30T00:00:00Z",
-      "coding_index": 52.9,
-      "intelligence_index": 41.2,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text",
-        "\ud83d\uddbc\ufe0f Image",
-        "\ud83d\udd0a Audio"
-      ],
-      "rank": 3,
-      "openrouter_url": "https://openrouter.ai/thinkingmachines/inkling-small:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 31.874526725433313,
-      "token_volume_24h": 87024088397
-    },
-    {
-      "id": "minimax/minimax-m2.7:free",
-      "canonical_slug": "minimax/minimax-m2.7-20260318",
-      "name": "MiniMax: MiniMax M2.7 (free)",
-      "created": 1773836697,
-      "description": "MiniMax-M2.7 is a next-generation large language model designed for autonomous, real-world productivity and continuous improvement. Built to actively participate in its own evolution, M2.7 integrates advanced agentic capabilities through multi-agent...",
-      "context_length": 196608,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 196608,
-        "is_moderated": false,
-        "max_completion_tokens": 176947
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 25.9,
-          "coding_index": 52.6,
-          "intelligence_index": 38.9
-        },
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1232.0,
-            "rank": 39,
-            "win_rate": 50.6
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1165.0,
-            "rank": 38,
-            "win_rate": 47.5
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1253.0,
-            "rank": 35,
-            "win_rate": 52.0
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1252.0,
-            "rank": 31,
-            "win_rate": 52.7
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1238.0,
-            "rank": 37,
-            "win_rate": 51.5
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1176.0,
-            "rank": 43,
-            "win_rate": 49.1
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1232.0,
-            "rank": 41,
-            "win_rate": 49.3
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1260.0,
-            "rank": 35,
-            "win_rate": 52.5
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": true,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "MiniMaxAI/MiniMax-M2.7",
-      "links": {
-        "details": "/api/v1/models/minimax/minimax-m2.7-20260318/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-03-18T00:00:00Z",
-      "coding_index": 52.6,
-      "intelligence_index": 38.9,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 4,
-      "openrouter_url": "https://openrouter.ai/minimax/minimax-m2.7:free",
-      "three_d_elo": 1232.0,
-      "three_d_win_rate": 50.6,
-      "three_d_rank": 39,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 1.9157727615827582,
-      "token_volume_24h": 477686289851
-    },
-    {
-      "id": "thinkingmachines/inkling:free",
-      "canonical_slug": "thinkingmachines/inkling-20260715",
-      "name": "Thinking Machines: Inkling (free)",
-      "created": 1784325956,
-      "description": "Inkling is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 41B active parameters out of 975B total. It is designed for general-purpose reasoning, coding, agentic and tool-use systems,...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+audio->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "is_moderated": false,
-        "max_completion_tokens": 262144
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 34.1,
-          "coding_index": 52.1,
-          "intelligence_index": 42.3
-        },
-        "design_arena": [
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1199.0,
-            "rank": 49,
-            "win_rate": 43.8
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1110.0,
-            "rank": 53,
-            "win_rate": 34.8
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1217.0,
-            "rank": 45,
-            "win_rate": 42.4
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1184.0,
-            "rank": 61,
-            "win_rate": 38.8
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1190.0,
-            "rank": 55,
-            "win_rate": 38.8
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1138.0,
-            "rank": 52,
-            "win_rate": 34.5
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1203.0,
-            "rank": 49,
-            "win_rate": 40.7
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1227.0,
-            "rank": 46,
-            "win_rate": 43.3
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "max",
-          "high",
-          "medium",
-          "low",
-          "minimal",
-          "none"
-        ],
-        "default_effort": "high",
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "thinkingmachines/Inkling",
-      "links": {
-        "details": "/api/v1/models/thinkingmachines/inkling-20260715/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "reasoning_effort",
-        "seed",
-        "stop",
-        "temperature",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-07-15T00:00:00Z",
-      "coding_index": 52.1,
-      "intelligence_index": 42.3,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text",
-        "\ud83d\uddbc\ufe0f Image",
-        "\ud83d\udd0a Audio"
-      ],
-      "rank": 5,
-      "openrouter_url": "https://openrouter.ai/thinkingmachines/inkling:free",
-      "three_d_elo": 1199.0,
-      "three_d_win_rate": 43.8,
-      "three_d_rank": 49,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 21.47744797582986,
-      "token_volume_24h": 217598146199
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 2491141823995
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -852,66 +184,73 @@
       },
       "benchmarks": {
         "artificial_analysis": {
-          "agentic_index": 27.5,
-          "coding_index": 49.3,
-          "intelligence_index": 38.3
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": 11.8
         },
         "design_arena": [
           {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1088.0,
+            "rank": 44,
+            "win_rate": 33.8
+          },
+          {
             "arena": "models",
             "category": "3d",
-            "elo": 1171.0,
-            "rank": 60,
-            "win_rate": 41.0
+            "elo": 1093.0,
+            "rank": 92,
+            "win_rate": 37.7
           },
           {
             "arena": "models",
             "category": "asciiart",
             "elo": 1099.0,
-            "rank": 55,
-            "win_rate": 36.4
+            "rank": 62,
+            "win_rate": 39.2
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1155.0,
-            "rank": 76,
-            "win_rate": 36.3
+            "elo": 1184.0,
+            "rank": 97,
+            "win_rate": 35.4
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1160.0,
-            "rank": 71,
-            "win_rate": 38.4
+            "elo": 1135.0,
+            "rank": 93,
+            "win_rate": 37.3
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1157.0,
-            "rank": 69,
-            "win_rate": 37.1
+            "elo": 1109.0,
+            "rank": 92,
+            "win_rate": 35.3
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1113.0,
-            "rank": 58,
-            "win_rate": 36.1
+            "elo": 1111.0,
+            "rank": 80,
+            "win_rate": 31.9
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1159.0,
-            "rank": 69,
-            "win_rate": 37.5
+            "elo": 1121.0,
+            "rank": 97,
+            "win_rate": 35.4
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1143.0,
-            "rank": 83,
-            "win_rate": 34.3
+            "elo": 1180.0,
+            "rank": 104,
+            "win_rate": 34.4
           }
         ]
       },
@@ -920,7 +259,8 @@
         "default_enabled": true,
         "supported_efforts": [
           "high",
-          "medium"
+          "medium",
+          "none"
         ],
         "default_effort": "high",
         "supports_max_tokens": true
@@ -954,21 +294,198 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-06-04T00:00:00Z",
-      "coding_index": 49.3,
-      "intelligence_index": 38.3,
+      "coding_index": null,
+      "intelligence_index": 11.8,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 6,
+      "rank": 2,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "three_d_elo": 1171.0,
-      "three_d_win_rate": 41.0,
-      "three_d_rank": 60,
+      "three_d_elo": 1093.0,
+      "three_d_win_rate": 37.7,
+      "three_d_rank": 92,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.6498700259948009,
-      "token_volume_24h": 4102089290708
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 4421914668140
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "canonical_slug": "liquid/lfm-3-1.7b-20261106",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "created": 1794009477,
+      "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 8192
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": 6.0
+        },
+        "design_arena": []
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "LiquidAI/LFM3-1.7B",
+      "links": {
+        "details": "/api/v1/models/liquid/lfm-3-1.7b-20261106/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {
+        "temperature": 0.1,
+        "top_k": 50,
+        "repetition_penalty": 1.1
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-11-06T00:00:00Z",
+      "coding_index": null,
+      "intelligence_index": 6.0,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 3,
+      "openrouter_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 65676286089
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "created": 1786452751,
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "is_moderated": false,
+        "max_completion_tokens": 65536
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": 5.5
+        },
+        "design_arena": []
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "links": {
+        "details": "/api/v1/models/nvidia/nemotron-3.5-lightning-20260807/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {},
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-08-07T00:00:00Z",
+      "coding_index": null,
+      "intelligence_index": 5.5,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 4,
+      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 396544236887
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -1003,9 +520,9 @@
       },
       "benchmarks": {
         "artificial_analysis": {
-          "agentic_index": 14.4,
-          "coding_index": 43.4,
-          "intelligence_index": 29.7
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": 4.4
         },
         "design_arena": []
       },
@@ -1045,23 +562,23 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-04-02T00:00:00Z",
-      "coding_index": 43.4,
-      "intelligence_index": 29.7,
+      "coding_index": null,
+      "intelligence_index": 4.4,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\uddbc\ufe0f Image",
         "\ud83d\udcdd Text",
         "\ud83c\udfa5 Video"
       ],
-      "rank": 7,
+      "rank": 5,
       "openrouter_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 3.115849997258451,
-      "token_volume_24h": 1965346529
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 426590016
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -1096,9 +613,9 @@
       },
       "benchmarks": {
         "artificial_analysis": {
-          "agentic_index": 11.0,
-          "coding_index": 39.3,
-          "intelligence_index": 26.1
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": 4.0
         },
         "design_arena": []
       },
@@ -1135,31 +652,31 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-04-03T00:00:00Z",
-      "coding_index": 39.3,
-      "intelligence_index": 26.1,
+      "coding_index": null,
+      "intelligence_index": 4.0,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\uddbc\ufe0f Image",
         "\ud83d\udcdd Text",
         "\ud83c\udfa5 Video"
       ],
-      "rank": 8,
+      "rank": 6,
       "openrouter_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.9596968349799937,
-      "token_volume_24h": 958674314
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 588578392
     },
     {
-      "id": "nvidia/nemotron-3-super-120b-a12b:free",
-      "canonical_slug": "nvidia/nemotron-3-super-120b-a12b-20230311",
-      "name": "NVIDIA: Nemotron 3 Super (free)",
-      "created": 1773245239,
-      "description": "NVIDIA Nemotron 3 Super is a 120B-parameter open hybrid MoE model, activating just 12B parameters for maximum compute efficiency and accuracy in complex multi-agent applications. Built on a hybrid Mamba-Transformer...",
-      "context_length": 262144,
+      "id": "baidu/ernie-5.5-flash-preview:free",
+      "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "created": 1794333533,
+      "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total...",
+      "context_length": 1024000,
       "architecture": {
         "modality": "text->text",
         "input_modalities": [
@@ -1178,50 +695,37 @@
         "image": "0"
       },
       "top_provider": {
-        "context_length": 262144,
+        "context_length": 1024000,
         "is_moderated": false,
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 921600
       },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 8.8,
-          "coding_index": 37.7,
-          "intelligence_index": 25.7
-        },
-        "design_arena": []
-      },
+      "benchmarks": null,
       "reasoning": {
         "mandatory": false,
         "default_enabled": true,
         "supported_efforts": [
+          "high",
           "medium",
-          "low"
+          "low",
+          "none"
         ],
-        "default_effort": "medium",
-        "supports_max_tokens": true
+        "default_effort": "high",
+        "supports_max_tokens": false
       },
       "expiration_date": null,
       "knowledge_cutoff": null,
-      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+      "hugging_face_id": "baidu/ERNIE-5.5-Flash-Preview",
       "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3-super-120b-a12b-20230311/endpoints"
+        "details": "/api/v1/models/baidu/ernie-5.5-flash-preview-20261110/endpoints"
       },
       "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
+      "default_parameters": {},
       "supported_parameters": [
         "include_reasoning",
         "max_tokens",
         "reasoning",
         "reasoning_effort",
         "response_format",
-        "seed",
         "structured_outputs",
         "temperature",
         "tool_choice",
@@ -1230,366 +734,22 @@
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "2023-03-11T00:00:00Z",
-      "coding_index": 37.7,
-      "intelligence_index": 25.7,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 9,
-      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-super-120b-a12b:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 350951415120
-    },
-    {
-      "id": "cohere/north-mini-code:free",
-      "canonical_slug": "cohere/north-mini-code-20260617",
-      "name": "Cohere: North Mini Code (free)",
-      "created": 1781723748,
-      "description": "North Mini Code is Cohere's first agentic coding model and the debut of its North family. A sparse mixture-of-experts model with 30B total parameters and 3B active, it is optimized...",
-      "context_length": 256000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Cohere",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 256000,
-        "is_moderated": true,
-        "max_completion_tokens": 64000
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 3.1,
-          "coding_index": 36.5,
-          "intelligence_index": 20.2
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "CohereLabs/North-Mini-Code-1.0",
-      "links": {
-        "details": "/api/v1/models/cohere/north-mini-code-20260617/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-06-17T00:00:00Z",
-      "coding_index": 36.5,
-      "intelligence_index": 20.2,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 10,
-      "openrouter_url": "https://openrouter.ai/cohere/north-mini-code:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": null,
-      "token_volume_24h": 102110471498
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning:free",
-      "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
-      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-      "created": 1786452751,
-      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "is_moderated": false,
-        "max_completion_tokens": 65536
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": 13.8,
-          "coding_index": 26.8,
-          "intelligence_index": 23.6
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-      "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3.5-lightning-20260807/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-08-07T00:00:00Z",
-      "coding_index": 26.8,
-      "intelligence_index": 23.6,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 11,
-      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 932194297003
-    },
-    {
-      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
-      "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
-      "created": 1777393095,
-      "description": "NVIDIA Nemotron\u2122 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
-      "context_length": 256000,
-      "architecture": {
-        "modality": "text+image+audio+video->text",
-        "input_modalities": [
-          "text",
-          "audio",
-          "image",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 256000,
-        "is_moderated": false,
-        "max_completion_tokens": 65536
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": null,
-          "coding_index": 13.8,
-          "intelligence_index": null
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": true
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
-      "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": 0.6,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-04-28T00:00:00Z",
-      "coding_index": 13.8,
-      "intelligence_index": null,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text",
-        "\ud83d\udd0a Audio",
-        "\ud83d\uddbc\ufe0f Image",
-        "\ud83c\udfa5 Video"
-      ],
-      "rank": 12,
-      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": null,
-      "token_volume_24h": 37713523272
-    },
-    {
-      "id": "dots-studio/dots-3-note-preview:free",
-      "canonical_slug": "dots-studio/dots-3-note-preview-20260813",
-      "name": "Dots Studio: Dots3-Note Preview (free)",
-      "created": 1786680361,
-      "description": "Dots3-Note Preview is an open-weight mixture-of-experts model from Dots Studio, with 16B active parameters out of 280B total. It is the lightest model in the Dots 3 family and is...",
-      "context_length": 512000,
-      "architecture": {
-        "modality": "text+image->text",
-        "input_modalities": [
-          "text",
-          "image"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 512000,
-        "is_moderated": false,
-        "max_completion_tokens": 460800
-      },
-      "benchmarks": null,
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": "2026-09-30",
-      "knowledge_cutoff": null,
-      "hugging_face_id": null,
-      "links": {
-        "details": "/api/v1/models/dots-studio/dots-3-note-preview-20260813/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-08-13T00:00:00Z",
+      "release_date": "2026-11-10T00:00:00Z",
       "coding_index": null,
       "intelligence_index": null,
       "is_expired": false,
       "modalities_badges": [
-        "\ud83d\udcdd Text",
-        "\ud83d\uddbc\ufe0f Image"
+        "\ud83d\udcdd Text"
       ],
-      "rank": 13,
-      "openrouter_url": "https://openrouter.ai/dots-studio/dots-3-note-preview:free",
+      "rank": 7,
+      "openrouter_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 186256482277
+      "token_volume_24h": 2902813506106
     },
     {
       "id": "google/lyria-3-clip-preview",
@@ -1656,14 +816,14 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 14,
+      "rank": 8,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-clip-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": null,
+      "error_rate_pct": 0.0,
       "token_volume_24h": null
     },
     {
@@ -1731,27 +891,30 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 15,
+      "rank": 9,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-pro-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
+      "error_rate_pct": 100.0,
       "token_volume_24h": null
     },
     {
-      "id": "inclusionai/ling-3.0-flash-fin:free",
-      "canonical_slug": "inclusionai/ling-3.0-flash-fin-20260827",
-      "name": "Ling 3.0 Flash Fin (free)",
-      "created": 1787846290,
-      "description": "Ling 3.0 Flash Fin is a finance-focused mixture-of-experts model from InclusionAI, built on Ling 3.0 Flash with 5.1B active parameters out of 124B total. It is designed for real-world investment...",
-      "context_length": 262144,
+      "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "canonical_slug": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428",
+      "name": "NVIDIA: Nemotron 3 Nano Omni (free)",
+      "created": 1777393095,
+      "description": "NVIDIA Nemotron\u2122 3 Nano Omni is a 30B-A3B open multimodal model designed to function as a perception and context sub-agent in enterprise agent systems. It accepts text, image, video, and...",
+      "context_length": 256000,
       "architecture": {
-        "modality": "text->text",
+        "modality": "text+image+audio+video->text",
         "input_modalities": [
-          "text"
+          "text",
+          "audio",
+          "image",
+          "video"
         ],
         "output_modalities": [
           "text"
@@ -1766,239 +929,79 @@
         "image": "0"
       },
       "top_provider": {
-        "context_length": 262144,
+        "context_length": 256000,
         "is_moderated": false,
-        "max_completion_tokens": 32768
+        "max_completion_tokens": 65536
       },
-      "benchmarks": null,
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "coding_index": null,
+          "intelligence_index": null
+        },
+        "design_arena": []
+      },
       "reasoning": {
         "mandatory": false,
         "default_enabled": true,
         "supported_efforts": [],
         "default_effort": null,
-        "supports_max_tokens": false
+        "supports_max_tokens": true
       },
       "expiration_date": null,
       "knowledge_cutoff": null,
-      "hugging_face_id": null,
+      "hugging_face_id": "nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16",
       "links": {
-        "details": "/api/v1/models/inclusionai/ling-3.0-flash-fin-20260827/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-08-27T00:00:00Z",
-      "coding_index": null,
-      "intelligence_index": null,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 16,
-      "openrouter_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-fin:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 675778760608
-    },
-    {
-      "id": "inclusionai/ling-3.0-flash-sante:free",
-      "canonical_slug": "inclusionai/ling-3.0-flash-sante-20260904",
-      "name": "inclusionAI: Ling 3.0 Flash Sante (free)",
-      "created": 1788545946,
-      "description": "Ling 3.0 Flash Sante is a health and medicine-focused mixture-of-experts model from InclusionAI, built on Ling 3.0 Flash with 5.1B active parameters out of 124B total. It is designed for...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "is_moderated": false,
-        "max_completion_tokens": 32768
-      },
-      "benchmarks": null,
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": null,
-      "links": {
-        "details": "/api/v1/models/inclusionai/ling-3.0-flash-sante-20260904/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "frequency_penalty",
-        "include_reasoning",
-        "logprobs",
-        "max_tokens",
-        "presence_penalty",
-        "reasoning",
-        "repetition_penalty",
-        "seed",
-        "stop",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_logprobs",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-09-04T00:00:00Z",
-      "coding_index": null,
-      "intelligence_index": null,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 17,
-      "openrouter_url": "https://openrouter.ai/inclusionai/ling-3.0-flash-sante:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": null,
-      "token_volume_24h": null
-    },
-    {
-      "id": "liquid/lfm-2.5-2.6b:free",
-      "canonical_slug": "liquid/lfm-2.5-2.6b-20260811",
-      "name": "LiquidAI: LFM2.5-2.6B (free)",
-      "created": 1786470519,
-      "description": "LFM2.5-2.6B is a compact reasoning model from Liquid AI. It is suited for agent workflows, data extraction, RAG, and long-context processing. Liquid advises against using it for agentic coding or...",
-      "context_length": 65536,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 65536,
-        "is_moderated": false,
-        "max_completion_tokens": 8192
-      },
-      "benchmarks": null,
-      "reasoning": {
-        "mandatory": true,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "LiquidAI/LFM2.5-2.6B",
-      "links": {
-        "details": "/api/v1/models/liquid/lfm-2.5-2.6b-20260811/endpoints"
+        "details": "/api/v1/models/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning-20260428/endpoints"
       },
       "alias_target": null,
       "default_parameters": {
-        "temperature": 0.1,
-        "top_k": 50,
-        "repetition_penalty": 1.1
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
       },
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
-        "logprobs",
-        "max_completion_tokens",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
         "reasoning",
-        "repetition_penalty",
-        "response_format",
         "seed",
-        "stop",
-        "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
-        "top_logprobs",
         "top_p"
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "2026-08-11T00:00:00Z",
+      "release_date": "2026-04-28T00:00:00Z",
       "coding_index": null,
       "intelligence_index": null,
       "is_expired": false,
       "modalities_badges": [
-        "\ud83d\udcdd Text"
+        "\ud83d\udcdd Text",
+        "\ud83d\udd0a Audio",
+        "\ud83d\uddbc\ufe0f Image",
+        "\ud83c\udfa5 Video"
       ],
-      "rank": 18,
-      "openrouter_url": "https://openrouter.ai/liquid/lfm-2.5-2.6b:free",
+      "rank": 10,
+      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 10794995112
+      "token_volume_24h": 195684744945
     },
     {
-      "id": "nvidia/nemotron-3.5-content-safety:free",
-      "canonical_slug": "nvidia/nemotron-3.5-content-safety-20260604",
-      "name": "NVIDIA: Nemotron 3.5 Content Safety (free)",
-      "created": 1780581864,
-      "description": "NVIDIA Nemotron 3.5 Content Safety is a compact 4B-parameter multimodal guardrail model from NVIDIA, fine-tuned from Google Gemma-3-4B. It moderates both inputs to and responses from LLMs and VLMs, accepting...",
-      "context_length": 128000,
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_length": 1048576,
       "architecture": {
         "modality": "text+image->text",
         "input_modalities": [
@@ -2018,44 +1021,58 @@
         "image": "0"
       },
       "top_provider": {
-        "context_length": 128000,
+        "context_length": 1048576,
         "is_moderated": false,
-        "max_completion_tokens": 8192
+        "max_completion_tokens": 943718
       },
       "benchmarks": null,
       "reasoning": {
         "mandatory": false,
         "default_enabled": true,
-        "supported_efforts": [],
-        "default_effort": null,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high",
         "supports_max_tokens": false
       },
       "expiration_date": null,
       "knowledge_cutoff": null,
-      "hugging_face_id": "nvidia/Nemotron-3.5-Content-Safety",
+      "hugging_face_id": null,
       "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3.5-content-safety-20260604/endpoints"
+        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
       },
       "alias_target": null,
-      "default_parameters": {
-        "temperature": null,
-        "top_p": null,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
+      "default_parameters": {},
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
+        "logprobs",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
         "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
+        "response_format",
         "seed",
+        "stop",
+        "structured_outputs",
         "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
         "top_p"
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "2026-06-04T00:00:00Z",
+      "release_date": "2026-10-27T00:00:00Z",
       "coding_index": null,
       "intelligence_index": null,
       "is_expired": false,
@@ -2063,159 +1080,92 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 19,
-      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-content-safety:free",
+      "rank": 11,
+      "openrouter_url": "https://openrouter.ai/particle-ai/particle-1:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 625889077561
+    },
+    {
+      "id": "recursive/flint-v1.0:free",
+      "canonical_slug": "recursive/flint-v1.0-20261021",
+      "name": "Recursive: Flint (free)",
+      "created": 1792622765,
+      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 235929
+      },
+      "benchmarks": null,
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "RecursiveSI/flint",
+      "links": {
+        "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {},
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-10-21T00:00:00Z",
+      "coding_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 12,
+      "openrouter_url": "https://openrouter.ai/recursive/flint-v1.0:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 1633982379
-    },
-    {
-      "id": "poolside/laguna-s-2.1:free",
-      "canonical_slug": "poolside/laguna-s-2.1-20260720",
-      "name": "Poolside: Laguna S 2.1 (free)",
-      "created": 1784652683,
-      "description": "Laguna S 2.1 is the latest coding agent model from [Poolside](<https://poolside.ai/>). Laguna S 2.1 is a 118B total parameter model with 8B active parameters, scoring 70.2% on Terminal-Bench 2.1 and...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "is_moderated": false,
-        "max_completion_tokens": 32768
-      },
-      "benchmarks": null,
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "poolside/Laguna-S-2.1",
-      "links": {
-        "details": "/api/v1/models/poolside/laguna-s-2.1-20260720/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-07-20T00:00:00Z",
-      "coding_index": null,
-      "intelligence_index": null,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 20,
-      "openrouter_url": "https://openrouter.ai/poolside/laguna-s-2.1:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 1362647497707
-    },
-    {
-      "id": "poolside/laguna-xs-2.1:free",
-      "canonical_slug": "poolside/laguna-xs-2.1-20260625",
-      "name": "Poolside: Laguna XS 2.1 (free)",
-      "created": 1783002429,
-      "description": "Laguna XS 2.1 is the latest coding agent model in the 33B-A3B category from [Poolside](https://poolside.ai/) and a step forward from their Laguna XS.2 model (released in April 2026). It combines...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "is_moderated": false,
-        "max_completion_tokens": 32768
-      },
-      "benchmarks": null,
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "poolside/Laguna-XS-2.1",
-      "links": {
-        "details": "/api/v1/models/poolside/laguna-xs-2.1-20260625/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "temperature",
-        "tool_choice",
-        "tools"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-06-25T00:00:00Z",
-      "coding_index": null,
-      "intelligence_index": null,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 21,
-      "openrouter_url": "https://openrouter.ai/poolside/laguna-xs-2.1:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 101927310422
+      "token_volume_24h": 189441431390
     }
   ]
 }
