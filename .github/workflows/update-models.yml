@@ -65,21 +65,17 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # models.json is fully regenerated each run, so any local changes
-          # are stale by definition. Discard them rather than trying to
-          # 3-way merge, which can produce conflicts if a prior run committed
-          # in between. (See issue #1.)
+          # models.json is fully regenerated each run, so our copy is
+          # authoritative. Set it aside, pull, then put it back rather than
+          # 3-way merging, which can conflict if a prior run committed in
+          # between. (See issue #1.)
+          cp models.json "$RUNNER_TEMP/models.json"
           git checkout -- models.json
-
           git pull --rebase --autostash
-          # Verify no conflict markers slipped in (defense in depth).
-          if grep -qE '^(<<<<<<<|=======|>>>>>>>) ' models.json; then
-            echo "ERROR: conflict markers detected in models.json after pull" >&2
-            exit 1
-          fi
+          cp "$RUNNER_TEMP/models.json" models.json
 
+          git add models.json
           if ! git diff --staged --quiet -- models.json; then
-            git add models.json
             git commit -m "Update models.json $(date +%F)"
             git push
           else
