@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T21:42:14.605478+00:00",
+  "fetched_at": "2026-12-02T01:03:46.118490+00:00",
   "count": 12,
   "models": [
     {
@@ -43,23 +43,23 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 877.0,
-            "rank": 30,
-            "win_rate": 18.7
+            "elo": 878.0,
+            "rank": 31,
+            "win_rate": 19.0
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1075.0,
+            "elo": 1073.0,
             "rank": 47,
-            "win_rate": 33.9
+            "win_rate": 33.6
           },
           {
             "arena": "models",
             "category": "3d",
             "elo": 1083.0,
             "rank": 97,
-            "win_rate": 27.7
+            "win_rate": 27.6
           },
           {
             "arena": "models",
@@ -100,7 +100,7 @@
             "arena": "models",
             "category": "website",
             "elo": 1206.0,
-            "rank": 93,
+            "rank": 94,
             "win_rate": 34.5
           }
         ]
@@ -146,12 +146,12 @@
       "rank": 1,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
       "three_d_elo": 1083.0,
-      "three_d_win_rate": 27.7,
+      "three_d_win_rate": 27.6,
       "three_d_rank": 97,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 2491141823995
+      "error_rate_pct": 8.57142857142857,
+      "token_volume_24h": 2501626367925
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -192,7 +192,7 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1088.0,
+            "elo": 1091.0,
             "rank": 44,
             "win_rate": 33.8
           },
@@ -206,8 +206,8 @@
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1099.0,
-            "rank": 62,
+            "elo": 1098.0,
+            "rank": 64,
             "win_rate": 39.2
           },
           {
@@ -220,16 +220,16 @@
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1135.0,
+            "elo": 1134.0,
             "rank": 93,
             "win_rate": 37.3
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1109.0,
+            "elo": 1108.0,
             "rank": 92,
-            "win_rate": 35.3
+            "win_rate": 35.2
           },
           {
             "arena": "models",
@@ -241,9 +241,9 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1121.0,
+            "elo": 1122.0,
             "rank": 97,
-            "win_rate": 35.3
+            "win_rate": 35.5
           },
           {
             "arena": "models",
@@ -308,7 +308,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 4421914668140
+      "token_volume_24h": 4334178783379
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -403,8 +403,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 65676286089
+      "error_rate_pct": null,
+      "token_volume_24h": 66726642184
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -485,7 +485,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 396544236887
+      "token_volume_24h": 404552558678
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -577,8 +577,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 4.629629629629619,
-      "token_volume_24h": 426590016
+      "error_rate_pct": 3.6324786324786373,
+      "token_volume_24h": 428289100
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -668,7 +668,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 588578392
+      "token_volume_24h": 597406833
     },
     {
       "id": "scaledown/toolcall:free",
@@ -730,7 +730,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": null
+      "token_volume_24h": 35712581183
     },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -811,7 +811,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 2902813506106
+      "token_volume_24h": 2912327606245
     },
     {
       "id": "recursive/flint-v1.0:free",
@@ -888,7 +888,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 189441431390
+      "token_volume_24h": 191881568834
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -982,7 +982,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 195684744945
+      "token_volume_24h": 202739781490
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -1056,7 +1056,7 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 33.33333333333334,
+      "error_rate_pct": 83.33333333333334,
       "token_volume_24h": null
     },
     {
@@ -1131,7 +1131,7 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
+      "error_rate_pct": null,
       "token_volume_24h": null
     }
   ]
