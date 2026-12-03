@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-02T01:03:46.118490+00:00",
-  "count": 12,
+  "fetched_at": "2026-12-03T06:07:49.755538+00:00",
+  "count": 14,
   "models": [
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -36,72 +36,72 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 23.5,
-          "intelligence_index": 13.6
+          "engineering_index": 23.0,
+          "intelligence_index": 14.0
         },
         "design_arena": [
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 878.0,
-            "rank": 31,
-            "win_rate": 19.0
+            "elo": 896.0,
+            "rank": 34,
+            "win_rate": 20.1
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1073.0,
-            "rank": 47,
-            "win_rate": 33.6
+            "elo": 1080.0,
+            "rank": 46,
+            "win_rate": 34.2
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1083.0,
-            "rank": 97,
-            "win_rate": 27.6
+            "elo": 1069.0,
+            "rank": 100,
+            "win_rate": 26.0
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1188.0,
+            "elo": 1187.0,
             "rank": 95,
-            "win_rate": 31.8
+            "win_rate": 31.4
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1095.0,
+            "elo": 1103.0,
             "rank": 109,
-            "win_rate": 27.5
+            "win_rate": 28.6
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1067.0,
-            "rank": 108,
-            "win_rate": 26.9
+            "elo": 1061.0,
+            "rank": 109,
+            "win_rate": 26.4
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1112.0,
-            "rank": 78,
-            "win_rate": 25.8
+            "elo": 1116.0,
+            "rank": 79,
+            "win_rate": 26.1
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1144.0,
+            "elo": 1137.0,
             "rank": 88,
-            "win_rate": 32.8
+            "win_rate": 32.0
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1206.0,
+            "elo": 1204.0,
             "rank": 94,
-            "win_rate": 34.5
+            "win_rate": 34.3
           }
         ]
       },
@@ -135,8 +135,8 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-10-15T00:00:00Z",
-      "engineering_index": 23.5,
-      "intelligence_index": 13.6,
+      "engineering_index": 23.0,
+      "intelligence_index": 14.0,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text",
@@ -145,13 +145,13 @@
       ],
       "rank": 1,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
-      "three_d_elo": 1083.0,
-      "three_d_win_rate": 27.6,
-      "three_d_rank": 97,
+      "three_d_elo": 1069.0,
+      "three_d_win_rate": 26.0,
+      "three_d_rank": 100,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 8.57142857142857,
-      "token_volume_24h": 2501626367925
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 2596121487754
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -185,72 +185,72 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 22.8,
-          "intelligence_index": 11.8
+          "engineering_index": 23.0,
+          "intelligence_index": 12.0
         },
         "design_arena": [
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1091.0,
+            "elo": 1100.0,
             "rank": 44,
-            "win_rate": 33.8
+            "win_rate": 34.6
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1093.0,
-            "rank": 92,
-            "win_rate": 37.7
+            "elo": 1083.0,
+            "rank": 97,
+            "win_rate": 36.9
           },
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1098.0,
-            "rank": 64,
+            "elo": 1097.0,
+            "rank": 65,
             "win_rate": 39.2
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1184.0,
-            "rank": 97,
-            "win_rate": 35.3
+            "elo": 1182.0,
+            "rank": 100,
+            "win_rate": 35.0
           },
           {
             "arena": "models",
             "category": "dataviz",
-            "elo": 1134.0,
-            "rank": 93,
-            "win_rate": 37.3
+            "elo": 1135.0,
+            "rank": 95,
+            "win_rate": 37.4
           },
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1108.0,
-            "rank": 92,
-            "win_rate": 35.2
+            "elo": 1100.0,
+            "rank": 93,
+            "win_rate": 34.5
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1111.0,
-            "rank": 80,
+            "elo": 1112.0,
+            "rank": 81,
             "win_rate": 31.9
           },
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1122.0,
+            "elo": 1121.0,
             "rank": 97,
-            "win_rate": 35.5
+            "win_rate": 35.4
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180.0,
+            "elo": 1178.0,
             "rank": 104,
-            "win_rate": 34.4
+            "win_rate": 34.3
           }
         ]
       },
@@ -294,21 +294,21 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-06-04T00:00:00Z",
-      "engineering_index": 22.8,
-      "intelligence_index": 11.8,
+      "engineering_index": 23.0,
+      "intelligence_index": 12.0,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
       "rank": 2,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "three_d_elo": 1093.0,
-      "three_d_win_rate": 37.7,
-      "three_d_rank": 92,
+      "three_d_elo": 1083.0,
+      "three_d_win_rate": 36.9,
+      "three_d_rank": 97,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 4334178783379
+      "token_volume_24h": 4329775514211
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -342,7 +342,7 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 16.3,
+          "engineering_index": 16.0,
           "intelligence_index": 6.0
         },
         "design_arena": []
@@ -390,7 +390,7 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-11-06T00:00:00Z",
-      "engineering_index": 16.3,
+      "engineering_index": 16.0,
       "intelligence_index": 6.0,
       "is_expired": false,
       "modalities_badges": [
@@ -404,7 +404,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 66726642184
+      "token_volume_24h": 67124923680
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -438,8 +438,8 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 15.5,
-          "intelligence_index": 5.5
+          "engineering_index": 15.0,
+          "intelligence_index": 6.0
         },
         "design_arena": []
       },
@@ -471,8 +471,8 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-08-07T00:00:00Z",
-      "engineering_index": 15.5,
-      "intelligence_index": 5.5,
+      "engineering_index": 15.0,
+      "intelligence_index": 6.0,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text"
@@ -485,7 +485,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 404552558678
+      "token_volume_24h": 416194495076
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -521,8 +521,8 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 11.9,
-          "intelligence_index": 4.4
+          "engineering_index": 12.0,
+          "intelligence_index": 4.0
         },
         "design_arena": []
       },
@@ -562,8 +562,8 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-04-02T00:00:00Z",
-      "engineering_index": 11.9,
-      "intelligence_index": 4.4,
+      "engineering_index": 12.0,
+      "intelligence_index": 4.0,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\uddbc\ufe0f Image",
@@ -577,8 +577,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 3.6324786324786373,
-      "token_volume_24h": 428289100
+      "error_rate_pct": 7.555018786902849,
+      "token_volume_24h": 427803775
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -614,7 +614,7 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 11.1,
+          "engineering_index": 11.0,
           "intelligence_index": 4.0
         },
         "design_arena": []
@@ -652,7 +652,7 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-04-03T00:00:00Z",
-      "engineering_index": 11.1,
+      "engineering_index": 11.0,
       "intelligence_index": 4.0,
       "is_expired": false,
       "modalities_badges": [
@@ -668,7 +668,164 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 597406833
+      "token_volume_24h": 579531672
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "canonical_slug": "~recursive/flint-latest",
+      "name": "Recursive: Flint Latest (free)",
+      "created": 1796252847,
+      "description": "This model always redirects to the latest model in the Flint family.",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Router",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 235929
+      },
+      "benchmarks": null,
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": "2026-06-01",
+      "hugging_face_id": null,
+      "links": {
+        "details": "/api/v1/models/~recursive/flint-latest/endpoints"
+      },
+      "alias_target": {
+        "slug": "recursive/flint-v1.1",
+        "name": "Recursive: Flint 1.1"
+      },
+      "default_parameters": {},
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "1970-01-01T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 7,
+      "openrouter_url": "https://openrouter.ai/~recursive/flint-latest:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": null,
+      "token_volume_24h": null
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "name": "Recursive: Flint 1.1 (free)",
+      "created": 1796248465,
+      "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 235929
+      },
+      "benchmarks": null,
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": "2026-06-01",
+      "hugging_face_id": "RecursiveSI/flint-v1.1",
+      "links": {
+        "details": "/api/v1/models/recursive/flint-v1.1-20261202/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {},
+      "supported_parameters": [
+        "include_reasoning",
+        "logprobs",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "stop",
+        "temperature",
+        "tools",
+        "top_logprobs",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-12-02T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 8,
+      "openrouter_url": "https://openrouter.ai/recursive/flint-v1.1:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": null,
+      "token_volume_24h": 503325103
     },
     {
       "id": "scaledown/toolcall:free",
@@ -722,7 +879,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 7,
+      "rank": 9,
       "openrouter_url": "https://openrouter.ai/scaledown/toolcall:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -730,7 +887,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 35712581183
+      "token_volume_24h": 156435554533
     },
     {
       "id": "baidu/ernie-5.5-flash-preview:free",
@@ -803,7 +960,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 8,
+      "rank": 10,
       "openrouter_url": "https://openrouter.ai/baidu/ernie-5.5-flash-preview:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -811,19 +968,20 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 2912327606245
+      "token_volume_24h": 2941567865772
     },
     {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "name": "Recursive: Flint (free)",
-      "created": 1792622765,
-      "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited...",
-      "context_length": 262144,
+      "id": "particle-ai/particle-1:free",
+      "canonical_slug": "particle-ai/particle-1-20261027",
+      "name": "Particle AI: Particle-1 (free)",
+      "created": 1793207893,
+      "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data...",
+      "context_length": 1048576,
       "architecture": {
-        "modality": "text->text",
+        "modality": "text+image->text",
         "input_modalities": [
-          "text"
+          "text",
+          "image"
         ],
         "output_modalities": [
           "text"
@@ -838,57 +996,74 @@
         "image": "0"
       },
       "top_provider": {
-        "context_length": 262144,
+        "context_length": 1048576,
         "is_moderated": false,
-        "max_completion_tokens": 235929
+        "max_completion_tokens": 943718
       },
       "benchmarks": null,
       "reasoning": {
-        "mandatory": true,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal",
+          "none"
+        ],
+        "default_effort": "high",
         "supports_max_tokens": false
       },
       "expiration_date": null,
       "knowledge_cutoff": null,
-      "hugging_face_id": "RecursiveSI/flint",
+      "hugging_face_id": null,
       "links": {
-        "details": "/api/v1/models/recursive/flint-v1.0-20261021/endpoints"
+        "details": "/api/v1/models/particle-ai/particle-1-20261027/endpoints"
       },
       "alias_target": null,
       "default_parameters": {},
       "supported_parameters": [
+        "frequency_penalty",
         "include_reasoning",
         "logprobs",
         "max_tokens",
+        "min_p",
+        "presence_penalty",
         "reasoning",
+        "reasoning_effort",
+        "repetition_penalty",
         "response_format",
         "seed",
         "stop",
+        "structured_outputs",
         "temperature",
+        "tool_choice",
         "tools",
+        "top_k",
         "top_logprobs",
         "top_p"
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "2026-10-21T00:00:00Z",
+      "release_date": "2026-10-27T00:00:00Z",
       "engineering_index": null,
       "intelligence_index": null,
       "is_expired": false,
       "modalities_badges": [
-        "\ud83d\udcdd Text"
+        "\ud83d\udcdd Text",
+        "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 9,
-      "openrouter_url": "https://openrouter.ai/recursive/flint-v1.0:free",
+      "rank": 11,
+      "openrouter_url": "https://openrouter.ai/particle-ai/particle-1:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": null,
-      "token_volume_24h": 191881568834
+      "error_rate_pct": 0.0,
+      "token_volume_24h": null
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -974,7 +1149,7 @@
         "\ud83d\uddbc\ufe0f Image",
         "\ud83c\udfa5 Video"
       ],
-      "rank": 10,
+      "rank": 12,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -982,7 +1157,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 202739781490
+      "token_volume_24h": 209423931886
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -1049,14 +1224,14 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 11,
+      "rank": 13,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-pro-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 83.33333333333334,
+      "error_rate_pct": null,
       "token_volume_24h": null
     },
     {
@@ -1124,7 +1299,7 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 12,
+      "rank": 14,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-clip-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
