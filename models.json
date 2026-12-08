@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T18:19:32.360453+00:00",
+  "fetched_at": "2026-12-08T17:35:37.882930+00:00",
   "count": 14,
   "models": [
     {
@@ -43,9 +43,9 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 910.0,
+            "elo": 907.0,
             "rank": 36,
-            "win_rate": 21.3
+            "win_rate": 21.0
           },
           {
             "arena": "agents",
@@ -92,16 +92,16 @@
           {
             "arena": "models",
             "category": "uicomponent",
-            "elo": 1128.0,
-            "rank": 90,
+            "elo": 1127.0,
+            "rank": 93,
             "win_rate": 31.2
           },
           {
             "arena": "models",
             "category": "website",
-            "elo": 1203.0,
-            "rank": 96,
-            "win_rate": 34.2
+            "elo": 1202.0,
+            "rank": 97,
+            "win_rate": 34.1
           }
         ]
       },
@@ -151,7 +151,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 2926550648889
+      "token_volume_24h": 3003689599278
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -192,9 +192,9 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1115.0,
+            "elo": 1114.0,
             "rank": 43,
-            "win_rate": 37.1
+            "win_rate": 37.4
           },
           {
             "arena": "models",
@@ -206,7 +206,7 @@
           {
             "arena": "models",
             "category": "asciiart",
-            "elo": 1092.0,
+            "elo": 1094.0,
             "rank": 66,
             "win_rate": 39.2
           },
@@ -308,7 +308,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 4629476913897
+      "token_volume_24h": 4561940844272
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -404,7 +404,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 71062371212
+      "token_volume_24h": 72751294054
     },
     {
       "id": "nvidia/nemotron-3.5-lightning:free",
@@ -484,8 +484,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 432267493688
+      "error_rate_pct": 0.6666666666666572,
+      "token_volume_24h": 445265577229
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -577,8 +577,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 5.555555555555557,
-      "token_volume_24h": 447750835
+      "error_rate_pct": 1.9607843137254832,
+      "token_volume_24h": 452942460
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -667,15 +667,15 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 589409897
+      "error_rate_pct": 1.3333333333333286,
+      "token_volume_24h": 586653035
     },
     {
-      "id": "stealth/tinsel-alpha",
-      "canonical_slug": "stealth/tinsel-alpha",
-      "name": "Tinsel Alpha",
-      "created": 1796352012,
-      "description": "Tinsel Alpha is a small model for high-volume coding and tool-use tasks. Use it for focused code edits, tool calls, and pulling key information from documents. In a larger workflow,...",
+      "id": "meta/muse-ember-1.1:free",
+      "canonical_slug": "meta/muse-ember-1.1-20261208",
+      "name": "Meta: Muse Ember 1.1 (free)",
+      "created": 1796741635,
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
       "context_length": 1048576,
       "architecture": {
         "modality": "text+image+file+audio+video->text",
@@ -700,7 +700,7 @@
       },
       "top_provider": {
         "context_length": 1048576,
-        "is_moderated": false,
+        "is_moderated": true,
         "max_completion_tokens": 943718
       },
       "benchmarks": null,
@@ -708,7 +708,12 @@
         "mandatory": true,
         "default_enabled": false,
         "supported_efforts": [
-          "max"
+          "max",
+          "xhigh",
+          "high",
+          "medium",
+          "low",
+          "minimal"
         ],
         "default_effort": "max",
         "supports_max_tokens": false
@@ -717,7 +722,7 @@
       "knowledge_cutoff": null,
       "hugging_face_id": null,
       "links": {
-        "details": "/api/v1/models/stealth/tinsel-alpha/endpoints"
+        "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
       },
       "alias_target": null,
       "default_parameters": {},
@@ -726,16 +731,18 @@
         "max_tokens",
         "reasoning",
         "reasoning_effort",
+        "repetition_penalty",
         "response_format",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
+        "top_k",
         "top_p"
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "1970-01-01T00:00:00Z",
+      "release_date": "2026-12-08T00:00:00Z",
       "engineering_index": null,
       "intelligence_index": null,
       "is_expired": false,
@@ -747,13 +754,13 @@
         "\ud83d\udd0a Audio"
       ],
       "rank": 7,
-      "openrouter_url": "https://openrouter.ai/stealth/tinsel-alpha",
+      "openrouter_url": "https://openrouter.ai/meta/muse-ember-1.1:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
+      "error_rate_pct": null,
       "token_volume_24h": null
     },
     {
@@ -911,7 +918,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 141179413875
+      "token_volume_24h": 191303807538
     },
     {
       "id": "scaledown/toolcall:free",
@@ -973,7 +980,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 433948204921
+      "token_volume_24h": 495594807387
     },
     {
       "id": "particle-ai/particle-1:free",
@@ -1032,6 +1039,7 @@
       "supported_parameters": [
         "frequency_penalty",
         "include_reasoning",
+        "logit_bias",
         "logprobs",
         "max_tokens",
         "min_p",
@@ -1068,7 +1076,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 291744884167
+      "token_volume_24h": 192736758494
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -1162,7 +1170,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 222967434751
+      "token_volume_24h": 226613935812
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -1236,7 +1244,7 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 33.33333333333334,
+      "error_rate_pct": 77.77777777777777,
       "token_volume_24h": null
     },
     {
