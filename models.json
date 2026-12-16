@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-16T01:51:24.376089+00:00",
-  "count": 17,
+  "fetched_at": "2026-12-16T16:38:53.237070+00:00",
+  "count": 16,
   "models": [
     {
       "id": "z-ai/glm-5.3:free",
@@ -41,21 +41,21 @@
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1176.0,
-            "rank": 30,
+            "elo": 1174.0,
+            "rank": 31,
             "win_rate": 52.2
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1212.0,
-            "rank": 19,
-            "win_rate": 54.5
+            "elo": 1211.0,
+            "rank": 20,
+            "win_rate": 54.4
           },
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1268.0,
+            "elo": 1267.0,
             "rank": 25,
             "win_rate": 55.4
           },
@@ -70,7 +70,7 @@
             "arena": "models",
             "category": "codecategories",
             "elo": 1338.0,
-            "rank": 28,
+            "rank": 29,
             "win_rate": 52.0
           },
           {
@@ -83,7 +83,7 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1256.0,
+            "elo": 1255.0,
             "rank": 29,
             "win_rate": 50.4
           },
@@ -105,7 +105,7 @@
             "arena": "models",
             "category": "website",
             "elo": 1328.0,
-            "rank": 28,
+            "rank": 29,
             "win_rate": 52.2
           },
           {
@@ -183,12 +183,12 @@
       ],
       "rank": 1,
       "openrouter_url": "https://openrouter.ai/z-ai/glm-5.3:free",
-      "three_d_elo": 1268.0,
+      "three_d_elo": 1267.0,
       "three_d_win_rate": 55.4,
       "three_d_rank": 25,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.3836317135549905,
+      "error_rate_pct": 0.5434782608695627,
       "token_volume_24h": 18331726675
     },
     {
@@ -232,23 +232,23 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 871.0,
-            "rank": 37,
-            "win_rate": 19.5
+            "elo": 876.0,
+            "rank": 38,
+            "win_rate": 20.0
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1137.0,
+            "elo": 1139.0,
             "rank": 42,
-            "win_rate": 40.9
+            "win_rate": 40.6
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1065.0,
+            "elo": 1061.0,
             "rank": 48,
-            "win_rate": 33.5
+            "win_rate": 32.8
           },
           {
             "arena": "agents",
@@ -262,13 +262,13 @@
             "category": "3d",
             "elo": 1053.0,
             "rank": 104,
-            "win_rate": 25.1
+            "win_rate": 25.2
           },
           {
             "arena": "models",
             "category": "codecategories",
             "elo": 1188.0,
-            "rank": 98,
+            "rank": 99,
             "win_rate": 31.3
           },
           {
@@ -281,8 +281,8 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1051.0,
-            "rank": 112,
+            "elo": 1050.0,
+            "rank": 114,
             "win_rate": 26.1
           },
           {
@@ -302,7 +302,7 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1204.0,
+            "elo": 1205.0,
             "rank": 100,
             "win_rate": 34.2
           }
@@ -349,11 +349,11 @@
       "rank": 2,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
       "three_d_elo": 1053.0,
-      "three_d_win_rate": 25.1,
+      "three_d_win_rate": 25.2,
       "three_d_rank": 104,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 11.111111111111114,
+      "error_rate_pct": 0.0,
       "token_volume_24h": 2122750869086
     },
     {
@@ -395,9 +395,9 @@
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1128.0,
-            "rank": 42,
-            "win_rate": 39.1
+            "elo": 1126.0,
+            "rank": 43,
+            "win_rate": 38.9
           },
           {
             "arena": "agents",
@@ -409,7 +409,7 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1072.0,
+            "elo": 1071.0,
             "rank": 101,
             "win_rate": 36.8
           },
@@ -424,7 +424,7 @@
             "arena": "models",
             "category": "codecategories",
             "elo": 1183.0,
-            "rank": 103,
+            "rank": 104,
             "win_rate": 34.9
           },
           {
@@ -437,8 +437,8 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1086.0,
-            "rank": 100,
+            "elo": 1085.0,
+            "rank": 101,
             "win_rate": 34.2
           },
           {
@@ -458,8 +458,8 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1180.0,
-            "rank": 108,
+            "elo": 1181.0,
+            "rank": 109,
             "win_rate": 34.5
           }
         ]
@@ -512,7 +512,7 @@
       ],
       "rank": 3,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "three_d_elo": 1072.0,
+      "three_d_elo": 1071.0,
       "three_d_win_rate": 36.8,
       "three_d_rank": 101,
       "avg_latency_ms": null,
@@ -694,7 +694,7 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.7407407407407334,
+      "error_rate_pct": 0.0,
       "token_volume_24h": 374285758764
     },
     {
@@ -787,7 +787,7 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 2.575757575757592,
+      "error_rate_pct": 1.3192267502612225,
       "token_volume_24h": 544135873
     },
     {
@@ -945,7 +945,7 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": null,
+      "error_rate_pct": 0.0,
       "token_volume_24h": null
     },
     {
@@ -1009,100 +1009,6 @@
       "avg_throughput_tps": null,
       "error_rate_pct": null,
       "token_volume_24h": 1990252821
-    },
-    {
-      "id": "meta/muse-ember-1.1:free",
-      "canonical_slug": "meta/muse-ember-1.1-20261208",
-      "name": "Meta: Muse Ember 1.1 (free)",
-      "created": 1796741635,
-      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document...",
-      "context_length": 1048576,
-      "architecture": {
-        "modality": "text+image+file+audio+video->text",
-        "input_modalities": [
-          "text",
-          "image",
-          "video",
-          "file",
-          "audio"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 1048576,
-        "is_moderated": false,
-        "max_completion_tokens": 524288
-      },
-      "benchmarks": null,
-      "reasoning": {
-        "mandatory": true,
-        "default_enabled": false,
-        "supported_efforts": [
-          "max",
-          "xhigh",
-          "high",
-          "medium",
-          "low",
-          "minimal"
-        ],
-        "default_effort": "max",
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": null,
-      "links": {
-        "details": "/api/v1/models/meta/muse-ember-1.1-20261208/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "repetition_penalty",
-        "response_format",
-        "seed",
-        "structured_outputs",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_k",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-12-08T00:00:00Z",
-      "engineering_index": null,
-      "intelligence_index": null,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text",
-        "\ud83d\uddbc\ufe0f Image",
-        "\ud83c\udfa5 Video",
-        "\ud83d\udcce File",
-        "\ud83d\udd0a Audio"
-      ],
-      "rank": 10,
-      "openrouter_url": "https://openrouter.ai/meta/muse-ember-1.1:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": null,
-      "token_volume_24h": 22583320650337
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -1174,7 +1080,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 11,
+      "rank": 10,
       "openrouter_url": "https://openrouter.ai/~recursive/flint-latest:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1251,7 +1157,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 12,
+      "rank": 11,
       "openrouter_url": "https://openrouter.ai/recursive/flint-v1.1:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1313,7 +1219,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 13,
+      "rank": 12,
       "openrouter_url": "https://openrouter.ai/scaledown/toolcall:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1406,7 +1312,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 14,
+      "rank": 13,
       "openrouter_url": "https://openrouter.ai/~z-ai/glm-latest:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1500,7 +1406,7 @@
         "\ud83d\uddbc\ufe0f Image",
         "\ud83c\udfa5 Video"
       ],
-      "rank": 15,
+      "rank": 14,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1575,7 +1481,7 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 16,
+      "rank": 15,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-pro-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1650,14 +1556,14 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 17,
+      "rank": 16,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-clip-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": null,
+      "error_rate_pct": 0.0,
       "token_volume_24h": null
     }
   ]
