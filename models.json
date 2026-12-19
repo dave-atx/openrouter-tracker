@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-18T11:55:41.397667+00:00",
-  "count": 16,
+  "fetched_at": "2026-12-19T11:26:14.670410+00:00",
+  "count": 17,
   "models": [
     {
       "id": "z-ai/glm-5.3:free",
@@ -34,15 +34,15 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 38.0,
-          "intelligence_index": 32.0
+          "engineering_index": 34.0,
+          "intelligence_index": null
         },
         "design_arena": [
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1174.0,
-            "rank": 32,
+            "elo": 1172.0,
+            "rank": 33,
             "win_rate": 52.2
           },
           {
@@ -50,13 +50,13 @@
             "category": "pdf",
             "elo": 1205.0,
             "rank": 22,
-            "win_rate": 53.5
+            "win_rate": 53.4
           },
           {
             "arena": "models",
             "category": "3d",
             "elo": 1266.0,
-            "rank": 27,
+            "rank": 28,
             "win_rate": 55.2
           },
           {
@@ -69,7 +69,7 @@
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1338.0,
+            "elo": 1337.0,
             "rank": 30,
             "win_rate": 52.0
           },
@@ -83,14 +83,14 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1256.0,
-            "rank": 30,
-            "win_rate": 50.4
+            "elo": 1254.0,
+            "rank": 32,
+            "win_rate": 50.3
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1292.0,
+            "elo": 1291.0,
             "rank": 24,
             "win_rate": 50.6
           },
@@ -104,9 +104,9 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1327.0,
-            "rank": 29,
-            "win_rate": 52.1
+            "elo": 1328.0,
+            "rank": 30,
+            "win_rate": 52.2
           },
           {
             "arena": "agents",
@@ -175,8 +175,8 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-08-16T00:00:00Z",
-      "engineering_index": 38.0,
-      "intelligence_index": 32.0,
+      "engineering_index": 34.0,
+      "intelligence_index": null,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text"
@@ -185,11 +185,11 @@
       "openrouter_url": "https://openrouter.ai/z-ai/glm-5.3:free",
       "three_d_elo": 1266.0,
       "three_d_win_rate": 55.2,
-      "three_d_rank": 27,
+      "three_d_rank": 28,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.16551724137930535,
-      "token_volume_24h": 38366977840
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 54761351711
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -225,30 +225,30 @@
       "benchmarks": {
         "artificial_analysis": {
           "agentic_index": null,
-          "engineering_index": 23.0,
-          "intelligence_index": 14.0
+          "engineering_index": 22.0,
+          "intelligence_index": 13.0
         },
         "design_arena": [
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 885.0,
+            "elo": 879.0,
             "rank": 37,
-            "win_rate": 20.4
+            "win_rate": 20.3
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1132.0,
-            "rank": 45,
-            "win_rate": 39.8
+            "elo": 1125.0,
+            "rank": 48,
+            "win_rate": 38.9
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1054.0,
-            "rank": 49,
-            "win_rate": 31.8
+            "elo": 1062.0,
+            "rank": 48,
+            "win_rate": 32.8
           },
           {
             "arena": "agents",
@@ -260,15 +260,15 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1053.0,
+            "elo": 1055.0,
             "rank": 106,
             "win_rate": 25.1
           },
           {
             "arena": "models",
             "category": "codecategories",
-            "elo": 1187.0,
-            "rank": 100,
+            "elo": 1186.0,
+            "rank": 101,
             "win_rate": 31.2
           },
           {
@@ -281,16 +281,16 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1050.0,
-            "rank": 114,
-            "win_rate": 26.0
+            "elo": 1049.0,
+            "rank": 116,
+            "win_rate": 26.1
           },
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1109.0,
+            "elo": 1112.0,
             "rank": 85,
-            "win_rate": 25.0
+            "win_rate": 25.2
           },
           {
             "arena": "models",
@@ -302,8 +302,8 @@
           {
             "arena": "models",
             "category": "website",
-            "elo": 1205.0,
-            "rank": 100,
+            "elo": 1204.0,
+            "rank": 102,
             "win_rate": 34.3
           }
         ]
@@ -338,8 +338,8 @@
       "supported_voices": null,
       "per_request_limits": null,
       "release_date": "2026-10-15T00:00:00Z",
-      "engineering_index": 23.0,
-      "intelligence_index": 14.0,
+      "engineering_index": 22.0,
+      "intelligence_index": 13.0,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text",
@@ -348,21 +348,21 @@
       ],
       "rank": 2,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
-      "three_d_elo": 1053.0,
+      "three_d_elo": 1055.0,
       "three_d_win_rate": 25.1,
       "three_d_rank": 106,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 2618646680375
+      "token_volume_24h": 2904117535891
     },
     {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
-      "name": "NVIDIA: Nemotron 3 Ultra (free)",
-      "created": 1780551208,
-      "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
-      "context_length": 1000000,
+      "id": "prime-intellect/intellect-4:free",
+      "canonical_slug": "prime-intellect/intellect-4-20261218",
+      "name": "Prime Intellect: INTELLECT-4 (free)",
+      "created": 1797646072,
+      "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing...",
+      "context_length": 1048576,
       "architecture": {
         "modality": "text->text",
         "input_modalities": [
@@ -381,504 +381,66 @@
         "image": "0"
       },
       "top_provider": {
-        "context_length": 1000000,
+        "context_length": 1048576,
         "is_moderated": false,
-        "max_completion_tokens": 65536
+        "max_completion_tokens": 131072
       },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": null,
-          "engineering_index": 23.0,
-          "intelligence_index": 12.0
-        },
-        "design_arena": [
-          {
-            "arena": "agents",
-            "category": "pdf",
-            "elo": 1110.0,
-            "rank": 45,
-            "win_rate": 37.2
-          },
-          {
-            "arena": "agents",
-            "category": "spreadsheet",
-            "elo": 1143.0,
-            "rank": 25,
-            "win_rate": 45.5
-          },
-          {
-            "arena": "models",
-            "category": "3d",
-            "elo": 1071.0,
-            "rank": 103,
-            "win_rate": 36.8
-          },
-          {
-            "arena": "models",
-            "category": "asciiart",
-            "elo": 1082.0,
-            "rank": 65,
-            "win_rate": 39.2
-          },
-          {
-            "arena": "models",
-            "category": "codecategories",
-            "elo": 1183.0,
-            "rank": 105,
-            "win_rate": 34.9
-          },
-          {
-            "arena": "models",
-            "category": "dataviz",
-            "elo": 1135.0,
-            "rank": 94,
-            "win_rate": 37.6
-          },
-          {
-            "arena": "models",
-            "category": "gamedev",
-            "elo": 1086.0,
-            "rank": 100,
-            "win_rate": 34.3
-          },
-          {
-            "arena": "models",
-            "category": "svg",
-            "elo": 1114.0,
-            "rank": 83,
-            "win_rate": 32.0
-          },
-          {
-            "arena": "models",
-            "category": "uicomponent",
-            "elo": 1117.0,
-            "rank": 99,
-            "win_rate": 35.3
-          },
-          {
-            "arena": "models",
-            "category": "website",
-            "elo": 1180.0,
-            "rank": 109,
-            "win_rate": 34.5
-          }
-        ]
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": true,
-        "supported_efforts": [
-          "high",
-          "medium",
-          "none"
-        ],
-        "default_effort": "high",
-        "supports_max_tokens": true
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-      "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3-ultra-550b-a55b-20260604/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": null,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "reasoning_effort",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-06-04T00:00:00Z",
-      "engineering_index": 23.0,
-      "intelligence_index": 12.0,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 3,
-      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
-      "three_d_elo": 1071.0,
-      "three_d_win_rate": 36.8,
-      "three_d_rank": 103,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 3458748181019
-    },
-    {
-      "id": "liquid/lfm-3-1.7b:free",
-      "canonical_slug": "liquid/lfm-3-1.7b-20261106",
-      "name": "LiquidAI: LFM3-1.7B (free)",
-      "created": 1794009477,
-      "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "is_moderated": false,
-        "max_completion_tokens": 8192
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": null,
-          "engineering_index": 16.0,
-          "intelligence_index": 6.0
-        },
-        "design_arena": []
-      },
+      "benchmarks": null,
       "reasoning": {
         "mandatory": true,
         "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
+        "supported_efforts": [
+          "max",
+          "high",
+          "low"
+        ],
+        "default_effort": "max",
         "supports_max_tokens": false
       },
       "expiration_date": null,
       "knowledge_cutoff": null,
-      "hugging_face_id": "LiquidAI/LFM3-1.7B",
+      "hugging_face_id": "PrimeIntellect/INTELLECT-4",
       "links": {
-        "details": "/api/v1/models/liquid/lfm-3-1.7b-20261106/endpoints"
+        "details": "/api/v1/models/prime-intellect/intellect-4-20261218/endpoints"
       },
       "alias_target": null,
       "default_parameters": {
-        "temperature": 0.1,
-        "top_k": 50,
-        "repetition_penalty": 1.1
+        "temperature": 1,
+        "top_p": 0.95
       },
       "supported_parameters": [
-        "frequency_penalty",
         "include_reasoning",
         "logprobs",
-        "max_completion_tokens",
         "max_tokens",
-        "min_p",
-        "presence_penalty",
+        "parallel_tool_calls",
         "reasoning",
-        "repetition_penalty",
+        "reasoning_effort",
         "response_format",
-        "seed",
-        "stop",
         "structured_outputs",
         "temperature",
         "tool_choice",
         "tools",
-        "top_k",
         "top_logprobs",
         "top_p"
       ],
       "supported_voices": null,
       "per_request_limits": null,
-      "release_date": "2026-11-06T00:00:00Z",
-      "engineering_index": 16.0,
-      "intelligence_index": 6.0,
+      "release_date": "2026-12-18T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
       "is_expired": false,
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 4,
-      "openrouter_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "rank": 3,
+      "openrouter_url": "https://openrouter.ai/prime-intellect/intellect-4:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 45089377293
-    },
-    {
-      "id": "nvidia/nemotron-3.5-lightning:free",
-      "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
-      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
-      "created": 1786452751,
-      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
-      "context_length": 1000000,
-      "architecture": {
-        "modality": "text->text",
-        "input_modalities": [
-          "text"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Other",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 1000000,
-        "is_moderated": false,
-        "max_completion_tokens": 65536
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": null,
-          "engineering_index": 15.0,
-          "intelligence_index": 6.0
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
-      "links": {
-        "details": "/api/v1/models/nvidia/nemotron-3.5-lightning-20260807/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {},
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-08-07T00:00:00Z",
-      "engineering_index": 15.0,
-      "intelligence_index": 6.0,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\udcdd Text"
-      ],
-      "rank": 5,
-      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 408669819131
-    },
-    {
-      "id": "google/gemma-4-31b-it:free",
-      "canonical_slug": "google/gemma-4-31b-it-20260402",
-      "name": "Google: Gemma 4 31B (free)",
-      "created": 1775148486,
-      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemma",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "is_moderated": false,
-        "max_completion_tokens": 32768
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": null,
-          "engineering_index": 12.0,
-          "intelligence_index": 4.0
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "google/gemma-4-31B-it",
-      "links": {
-        "details": "/api/v1/models/google/gemma-4-31b-it-20260402/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": 64,
-        "frequency_penalty": null,
-        "presence_penalty": null,
-        "repetition_penalty": null
-      },
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-04-02T00:00:00Z",
-      "engineering_index": 12.0,
-      "intelligence_index": 4.0,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\uddbc\ufe0f Image",
-        "\ud83d\udcdd Text",
-        "\ud83c\udfa5 Video"
-      ],
-      "rank": 6,
-      "openrouter_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 486565924
-    },
-    {
-      "id": "google/gemma-4-26b-a4b-it:free",
-      "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
-      "name": "Google: Gemma 4 26B A4B  (free)",
-      "created": 1775227989,
-      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
-      "context_length": 262144,
-      "architecture": {
-        "modality": "text+image+video->text",
-        "input_modalities": [
-          "image",
-          "text",
-          "video"
-        ],
-        "output_modalities": [
-          "text"
-        ],
-        "tokenizer": "Gemma",
-        "instruct_type": null
-      },
-      "pricing": {
-        "prompt": "0",
-        "completion": "0",
-        "request": "0",
-        "image": "0"
-      },
-      "top_provider": {
-        "context_length": 262144,
-        "is_moderated": false,
-        "max_completion_tokens": 32768
-      },
-      "benchmarks": {
-        "artificial_analysis": {
-          "agentic_index": null,
-          "engineering_index": 11.0,
-          "intelligence_index": 4.0
-        },
-        "design_arena": []
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "supported_efforts": [],
-        "default_effort": null,
-        "supports_max_tokens": false
-      },
-      "expiration_date": null,
-      "knowledge_cutoff": null,
-      "hugging_face_id": "google/gemma-4-26B-A4B-it",
-      "links": {
-        "details": "/api/v1/models/google/gemma-4-26b-a4b-it-20260403/endpoints"
-      },
-      "alias_target": null,
-      "default_parameters": {
-        "temperature": 1,
-        "top_p": 0.95,
-        "top_k": 64
-      },
-      "supported_parameters": [
-        "include_reasoning",
-        "max_tokens",
-        "reasoning",
-        "response_format",
-        "seed",
-        "temperature",
-        "tool_choice",
-        "tools",
-        "top_p"
-      ],
-      "supported_voices": null,
-      "per_request_limits": null,
-      "release_date": "2026-04-03T00:00:00Z",
-      "engineering_index": 11.0,
-      "intelligence_index": 4.0,
-      "is_expired": false,
-      "modalities_badges": [
-        "\ud83d\uddbc\ufe0f Image",
-        "\ud83d\udcdd Text",
-        "\ud83c\udfa5 Video"
-      ],
-      "rank": 7,
-      "openrouter_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
-      "three_d_elo": null,
-      "three_d_win_rate": null,
-      "three_d_rank": null,
-      "avg_latency_ms": null,
-      "avg_throughput_tps": null,
-      "error_rate_pct": 1.1904761904761898,
-      "token_volume_24h": 574142289
+      "token_volume_24h": null
     },
     {
       "id": "google/lyria-4",
@@ -938,14 +500,14 @@
         "\ud83d\udcdd Text",
         "\ud83d\udd0a Audio"
       ],
-      "rank": 8,
+      "rank": 4,
       "openrouter_url": "https://openrouter.ai/google/lyria-4",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": null,
+      "error_rate_pct": 0.0,
       "token_volume_24h": null
     },
     {
@@ -1000,7 +562,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 9,
+      "rank": 5,
       "openrouter_url": "https://openrouter.ai/scaledown/toolcall-fast:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1008,7 +570,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 52136485850
+      "token_volume_24h": 66372820140
     },
     {
       "id": "~recursive/flint-latest:free",
@@ -1080,7 +642,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 10,
+      "rank": 6,
       "openrouter_url": "https://openrouter.ai/~recursive/flint-latest:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1157,7 +719,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 11,
+      "rank": 7,
       "openrouter_url": "https://openrouter.ai/recursive/flint-v1.1:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1165,7 +727,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 330989146589
+      "token_volume_24h": 344918076988
     },
     {
       "id": "scaledown/toolcall:free",
@@ -1219,7 +781,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 12,
+      "rank": 8,
       "openrouter_url": "https://openrouter.ai/scaledown/toolcall:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1227,7 +789,103 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 609774531859
+      "token_volume_24h": 638460617200
+    },
+    {
+      "id": "liquid/lfm-3-1.7b:free",
+      "canonical_slug": "liquid/lfm-3-1.7b-20261106",
+      "name": "LiquidAI: LFM3-1.7B (free)",
+      "created": 1794009477,
+      "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 8192
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "engineering_index": null,
+          "intelligence_index": null
+        },
+        "design_arena": []
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "LiquidAI/LFM3-1.7B",
+      "links": {
+        "details": "/api/v1/models/liquid/lfm-3-1.7b-20261106/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {
+        "temperature": 0.1,
+        "top_k": 50,
+        "repetition_penalty": 1.1
+      },
+      "supported_parameters": [
+        "frequency_penalty",
+        "include_reasoning",
+        "logprobs",
+        "max_completion_tokens",
+        "max_tokens",
+        "min_p",
+        "presence_penalty",
+        "reasoning",
+        "repetition_penalty",
+        "response_format",
+        "seed",
+        "stop",
+        "structured_outputs",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_k",
+        "top_logprobs",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-11-06T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 9,
+      "openrouter_url": "https://openrouter.ai/liquid/lfm-3-1.7b:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 55627112992
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -1312,7 +970,7 @@
       "modalities_badges": [
         "\ud83d\udcdd Text"
       ],
-      "rank": 13,
+      "rank": 10,
       "openrouter_url": "https://openrouter.ai/~z-ai/glm-latest:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1321,6 +979,251 @@
       "avg_throughput_tps": null,
       "error_rate_pct": null,
       "token_volume_24h": null
+    },
+    {
+      "id": "nvidia/nemotron-3.5-lightning:free",
+      "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
+      "name": "NVIDIA: Nemotron 3.5 Lightning (free)",
+      "created": 1786452751,
+      "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "is_moderated": false,
+        "max_completion_tokens": 65536
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "engineering_index": null,
+          "intelligence_index": null
+        },
+        "design_arena": []
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+      "links": {
+        "details": "/api/v1/models/nvidia/nemotron-3.5-lightning-20260807/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {},
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-08-07T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 11,
+      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-lightning:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 422463187117
+    },
+    {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "canonical_slug": "nvidia/nemotron-3-ultra-550b-a55b-20260604",
+      "name": "NVIDIA: Nemotron 3 Ultra (free)",
+      "created": 1780551208,
+      "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it...",
+      "context_length": 1000000,
+      "architecture": {
+        "modality": "text->text",
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Other",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 1000000,
+        "is_moderated": false,
+        "max_completion_tokens": 65536
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "engineering_index": null,
+          "intelligence_index": null
+        },
+        "design_arena": [
+          {
+            "arena": "agents",
+            "category": "pdf",
+            "elo": 1110.0,
+            "rank": 45,
+            "win_rate": 37.1
+          },
+          {
+            "arena": "agents",
+            "category": "spreadsheet",
+            "elo": 1143.0,
+            "rank": 25,
+            "win_rate": 45.5
+          },
+          {
+            "arena": "models",
+            "category": "3d",
+            "elo": 1071.0,
+            "rank": 103,
+            "win_rate": 36.8
+          },
+          {
+            "arena": "models",
+            "category": "asciiart",
+            "elo": 1082.0,
+            "rank": 65,
+            "win_rate": 39.2
+          },
+          {
+            "arena": "models",
+            "category": "codecategories",
+            "elo": 1182.0,
+            "rank": 106,
+            "win_rate": 34.9
+          },
+          {
+            "arena": "models",
+            "category": "dataviz",
+            "elo": 1135.0,
+            "rank": 94,
+            "win_rate": 37.6
+          },
+          {
+            "arena": "models",
+            "category": "gamedev",
+            "elo": 1084.0,
+            "rank": 103,
+            "win_rate": 34.3
+          },
+          {
+            "arena": "models",
+            "category": "svg",
+            "elo": 1114.0,
+            "rank": 83,
+            "win_rate": 32.0
+          },
+          {
+            "arena": "models",
+            "category": "uicomponent",
+            "elo": 1117.0,
+            "rank": 99,
+            "win_rate": 35.3
+          },
+          {
+            "arena": "models",
+            "category": "website",
+            "elo": 1180.0,
+            "rank": 110,
+            "win_rate": 34.5
+          }
+        ]
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "supported_efforts": [
+          "high",
+          "medium",
+          "none"
+        ],
+        "default_effort": "high",
+        "supports_max_tokens": true
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
+      "links": {
+        "details": "/api/v1/models/nvidia/nemotron-3-ultra-550b-a55b-20260604/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": null,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "reasoning_effort",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-06-04T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\udcdd Text"
+      ],
+      "rank": 12,
+      "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "three_d_elo": 1071.0,
+      "three_d_win_rate": 36.8,
+      "three_d_rank": 103,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 3443007125579
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -1406,7 +1309,7 @@
         "\ud83d\uddbc\ufe0f Image",
         "\ud83c\udfa5 Video"
       ],
-      "rank": 14,
+      "rank": 13,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
       "three_d_elo": null,
       "three_d_win_rate": null,
@@ -1414,7 +1317,190 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 187388545274
+      "token_volume_24h": 208511021051
+    },
+    {
+      "id": "google/gemma-4-26b-a4b-it:free",
+      "canonical_slug": "google/gemma-4-26b-a4b-it-20260403",
+      "name": "Google: Gemma 4 26B A4B  (free)",
+      "created": 1775227989,
+      "description": "Gemma 4 26B A4B IT is an instruction-tuned Mixture-of-Experts (MoE) model from Google DeepMind. Despite 25.2B total parameters, only 3.8B activate per token during inference \u2014 delivering near-31B quality at...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Gemma",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 32768
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "engineering_index": null,
+          "intelligence_index": null
+        },
+        "design_arena": []
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "google/gemma-4-26B-A4B-it",
+      "links": {
+        "details": "/api/v1/models/google/gemma-4-26b-a4b-it-20260403/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": 64
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-04-03T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\uddbc\ufe0f Image",
+        "\ud83d\udcdd Text",
+        "\ud83c\udfa5 Video"
+      ],
+      "rank": 14,
+      "openrouter_url": "https://openrouter.ai/google/gemma-4-26b-a4b-it:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 0.0,
+      "token_volume_24h": 552731350
+    },
+    {
+      "id": "google/gemma-4-31b-it:free",
+      "canonical_slug": "google/gemma-4-31b-it-20260402",
+      "name": "Google: Gemma 4 31B (free)",
+      "created": 1775148486,
+      "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function...",
+      "context_length": 262144,
+      "architecture": {
+        "modality": "text+image+video->text",
+        "input_modalities": [
+          "image",
+          "text",
+          "video"
+        ],
+        "output_modalities": [
+          "text"
+        ],
+        "tokenizer": "Gemma",
+        "instruct_type": null
+      },
+      "pricing": {
+        "prompt": "0",
+        "completion": "0",
+        "request": "0",
+        "image": "0"
+      },
+      "top_provider": {
+        "context_length": 262144,
+        "is_moderated": false,
+        "max_completion_tokens": 32768
+      },
+      "benchmarks": {
+        "artificial_analysis": {
+          "agentic_index": null,
+          "engineering_index": null,
+          "intelligence_index": null
+        },
+        "design_arena": []
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "supported_efforts": [],
+        "default_effort": null,
+        "supports_max_tokens": false
+      },
+      "expiration_date": null,
+      "knowledge_cutoff": null,
+      "hugging_face_id": "google/gemma-4-31B-it",
+      "links": {
+        "details": "/api/v1/models/google/gemma-4-31b-it-20260402/endpoints"
+      },
+      "alias_target": null,
+      "default_parameters": {
+        "temperature": 1,
+        "top_p": 0.95,
+        "top_k": 64,
+        "frequency_penalty": null,
+        "presence_penalty": null,
+        "repetition_penalty": null
+      },
+      "supported_parameters": [
+        "include_reasoning",
+        "max_tokens",
+        "reasoning",
+        "response_format",
+        "seed",
+        "temperature",
+        "tool_choice",
+        "tools",
+        "top_p"
+      ],
+      "supported_voices": null,
+      "per_request_limits": null,
+      "release_date": "2026-04-02T00:00:00Z",
+      "engineering_index": null,
+      "intelligence_index": null,
+      "is_expired": false,
+      "modalities_badges": [
+        "\ud83d\uddbc\ufe0f Image",
+        "\ud83d\udcdd Text",
+        "\ud83c\udfa5 Video"
+      ],
+      "rank": 15,
+      "openrouter_url": "https://openrouter.ai/google/gemma-4-31b-it:free",
+      "three_d_elo": null,
+      "three_d_win_rate": null,
+      "three_d_rank": null,
+      "avg_latency_ms": null,
+      "avg_throughput_tps": null,
+      "error_rate_pct": 2.9399585921325126,
+      "token_volume_24h": 455230597
     },
     {
       "id": "google/lyria-3-pro-preview",
@@ -1481,14 +1567,14 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 15,
+      "rank": 16,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-pro-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
+      "error_rate_pct": null,
       "token_volume_24h": null
     },
     {
@@ -1556,7 +1642,7 @@
         "\ud83d\udcdd Text",
         "\ud83d\uddbc\ufe0f Image"
       ],
-      "rank": 16,
+      "rank": 17,
       "openrouter_url": "https://openrouter.ai/google/lyria-3-clip-preview",
       "three_d_elo": null,
       "three_d_win_rate": null,
