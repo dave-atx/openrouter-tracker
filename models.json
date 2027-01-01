@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T13:50:38.978476+00:00",
+  "fetched_at": "2027-01-01T14:26:31.557980+00:00",
   "count": 17,
   "models": [
     {
@@ -41,22 +41,22 @@
           {
             "arena": "agents",
             "category": "fullstack",
-            "elo": 1405.0,
-            "rank": 5,
-            "win_rate": 58.7
+            "elo": 1404.0,
+            "rank": 7,
+            "win_rate": 58.5
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1179.0,
+            "elo": 1177.0,
             "rank": 38,
             "win_rate": 52.2
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1204.0,
-            "rank": 23,
+            "elo": 1203.0,
+            "rank": 25,
             "win_rate": 53.9
           },
           {
@@ -64,7 +64,7 @@
             "category": "3d",
             "elo": 1252.0,
             "rank": 37,
-            "win_rate": 55.1
+            "win_rate": 55.2
           },
           {
             "arena": "models",
@@ -97,7 +97,7 @@
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1292.0,
+            "elo": 1293.0,
             "rank": 24,
             "win_rate": 50.8
           },
@@ -113,7 +113,7 @@
             "category": "website",
             "elo": 1328.0,
             "rank": 35,
-            "win_rate": 52.2
+            "win_rate": 52.1
           },
           {
             "arena": "agents",
@@ -125,8 +125,8 @@
           {
             "arena": "agents",
             "category": "python-pptxslides",
-            "elo": 1187.0,
-            "rank": 17,
+            "elo": 1178.0,
+            "rank": 18,
             "win_rate": 42.7
           },
           {
@@ -191,12 +191,12 @@
       "rank": 1,
       "openrouter_url": "https://openrouter.ai/z-ai/glm-5.3:free",
       "three_d_elo": 1252.0,
-      "three_d_win_rate": 55.1,
+      "three_d_win_rate": 55.2,
       "three_d_rank": 37,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 554369334018
+      "token_volume_24h": 568132983667
     },
     {
       "id": "nvidia/nemotron-3.5-super-vl:free",
@@ -239,29 +239,29 @@
           {
             "arena": "agents",
             "category": "codetovideo",
-            "elo": 821.0,
+            "elo": 814.0,
             "rank": 39,
-            "win_rate": 18.5
+            "win_rate": 18.2
           },
           {
             "arena": "agents",
             "category": "fullstack",
-            "elo": 1098.0,
-            "rank": 59,
-            "win_rate": 21.7
+            "elo": 1101.0,
+            "rank": 61,
+            "win_rate": 22.0
           },
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1142.0,
-            "rank": 53,
-            "win_rate": 40.1
+            "elo": 1138.0,
+            "rank": 54,
+            "win_rate": 39.8
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1070.0,
-            "rank": 53,
+            "elo": 1069.0,
+            "rank": 54,
             "win_rate": 34.9
           },
           {
@@ -274,9 +274,9 @@
           {
             "arena": "models",
             "category": "3d",
-            "elo": 1040.0,
+            "elo": 1042.0,
             "rank": 115,
-            "win_rate": 24.7
+            "win_rate": 24.8
           },
           {
             "arena": "models",
@@ -295,16 +295,16 @@
           {
             "arena": "models",
             "category": "gamedev",
-            "elo": 1041.0,
+            "elo": 1042.0,
             "rank": 121,
-            "win_rate": 25.9
+            "win_rate": 25.8
           },
           {
             "arena": "models",
             "category": "svg",
             "elo": 1113.0,
-            "rank": 84,
-            "win_rate": 25.2
+            "rank": 85,
+            "win_rate": 25.1
           },
           {
             "arena": "models",
@@ -318,7 +318,7 @@
             "category": "website",
             "elo": 1204.0,
             "rank": 109,
-            "win_rate": 33.9
+            "win_rate": 33.8
           }
         ]
       },
@@ -362,13 +362,13 @@
       ],
       "rank": 2,
       "openrouter_url": "https://openrouter.ai/nvidia/nemotron-3.5-super-vl:free",
-      "three_d_elo": 1040.0,
-      "three_d_win_rate": 24.7,
+      "three_d_elo": 1042.0,
+      "three_d_win_rate": 24.8,
       "three_d_rank": 115,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 3295652797309
+      "token_volume_24h": 3205325753359
     },
     {
       "id": "prime-intellect/intellect-4:free",
@@ -454,7 +454,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 106990071274
+      "token_volume_24h": 129702679379
     },
     {
       "id": "google/lyria-4",
@@ -679,7 +679,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 418386183534
+      "token_volume_24h": 411574738006
     },
     {
       "id": "scaledown/toolcall:free",
@@ -741,7 +741,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 294007962800
+      "token_volume_24h": 294611020843
     },
     {
       "id": "liquid/lfm-3-1.7b:free",
@@ -838,7 +838,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 85615064669
+      "token_volume_24h": 83534158248
     },
     {
       "id": "particle-ai/particle-1:free",
@@ -935,7 +935,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 524695668034
+      "token_volume_24h": 627759420306
     },
     {
       "id": "~z-ai/glm-latest:free",
@@ -1109,7 +1109,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 565736146620
+      "token_volume_24h": 547527551624
     },
     {
       "id": "nvidia/nemotron-3-ultra-550b-a55b:free",
@@ -1150,16 +1150,16 @@
           {
             "arena": "agents",
             "category": "mobileapps",
-            "elo": 1163.0,
-            "rank": 46,
-            "win_rate": 44.6
+            "elo": 1152.0,
+            "rank": 48,
+            "win_rate": 43.4
           },
           {
             "arena": "agents",
             "category": "pdf",
-            "elo": 1095.0,
-            "rank": 50,
-            "win_rate": 37.0
+            "elo": 1094.0,
+            "rank": 51,
+            "win_rate": 36.8
           },
           {
             "arena": "agents",
@@ -1206,8 +1206,8 @@
           {
             "arena": "models",
             "category": "svg",
-            "elo": 1113.0,
-            "rank": 85,
+            "elo": 1114.0,
+            "rank": 83,
             "win_rate": 31.9
           },
           {
@@ -1280,7 +1280,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": 0.0,
-      "token_volume_24h": 184361709241
+      "token_volume_24h": 353693877146
     },
     {
       "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -1374,7 +1374,7 @@
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
       "error_rate_pct": null,
-      "token_volume_24h": 188775151788
+      "token_volume_24h": 181695995438
     },
     {
       "id": "google/gemma-4-26b-a4b-it:free",
@@ -1463,8 +1463,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 548464374
+      "error_rate_pct": 0.2083333333333286,
+      "token_volume_24h": 528075775
     },
     {
       "id": "google/gemma-4-31b-it:free",
@@ -1556,8 +1556,8 @@
       "three_d_rank": null,
       "avg_latency_ms": null,
       "avg_throughput_tps": null,
-      "error_rate_pct": 0.0,
-      "token_volume_24h": 442110052
+      "error_rate_pct": 5.0,
+      "token_volume_24h": 422695777
     },
     {
       "id": "google/lyria-3-pro-preview",
